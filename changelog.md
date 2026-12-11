@@ -4,6 +4,28 @@
 #### **Telegram Channel**:
 - https://t.me/COPG_module
 ---
+## v7.8.3
+*Keep your floating apps visible even in apps that try to hide or detect them, global Wi-Fi MAC control, the sensor, DRM and getprop spoofs now also cover apps that read those values with native code, and the per-app proxy recovers on its own instead of dying under heavy uploads.*
+
+### New
+*   **Keep Overlay Windows** (global, FREE). Some apps ask Android to hide every other app's floating/overlay window while they are on screen (the `HIDE_OVERLAY_WINDOWS` API). With this on, your floating apps stay visible. It also hides the overlay from apps that detect a covering window through obscured touch events (for example Trust Wallet), so they no longer warn or block. Device-wide, in Settings, behind the system-server master switch.
+*   **Wi-Fi MAC control** (global, FREE). Set or randomize the Wi-Fi MAC the system reports.
+
+### Spoofs now cover native (NDK) reads
+*   **Sensor, DRM and getprop.** Fingerprinting libraries that read the sensor list, the Widevine ID or system properties with native C code (not the Java APIs) were still seeing the real values. The sensor (`sensor`), DRM (`drm`) and getprop spoofs now also hook the native paths (`ASensorManager`, `AMediaDrm`, in-process `__system_property_get`), so native readers get the spoofed values too.
+
+### Per-app proxy
+*   **Tunnels recover on their own.** A proxy tunnel that crashed, for example killed under memory pressure during a large video upload, stayed dead until you re-saved the config, so uploads stalled and traffic could fall back to your real connection. The daemon now watches each tunnel and restarts it within about 3 seconds, and pins it so the low-memory killer cannot take it. Fixes video uploads stalling and routing dying on heavy multi-clone setups.
+
+### GPS spoof is harder to detect
+*   **Wi-Fi and cell scans no longer give away your real location.** Faking the GPS coordinates alone was not enough: map and location services also work out where you are from nearby Wi-Fi networks and cell towers, so they could still find your real position. While the GPS spoof (`gps=`) is active, those nearby Wi-Fi and cell scans are now hidden and raw satellite data is blocked, so nothing can work around the fake location. Your own Wi-Fi and mobile data keep working normally.
+
+### Other
+*   **CPU model change applies right away.** Changing an app's CPU profile now force-stops the app so the new model takes effect on its next launch.
+*   **A disabled NoMount module is now respected.** If you turn NoMount off, the CPU and boot_id spoofs no longer drive it (its leftover binary is ignored); they fall back to the bind-mount path instead.
+*   Updated the v7878 engine for better Android 17 stability.
+
+---
 ## v7.8.2
 *Two new spoofs (GSF ID and OAID), a new Paper look for the WebUI (now the default), bug reports in one tap, your proxy no longer leaks DNS or your real IP, GPS and mock location keep working when the system returns no fix, turning CPU spoof off reverts to the real CPU, installs work on more broken ROMs, and Russian joins the languages.*
 
