@@ -49,7 +49,8 @@ are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, 
 - **Device Spoofing** `FREE` — per-app Build profile: brand, model, fingerprint, SDK, baseband, serial + 12 extra Build fields, so each app sees the exact flagship it rewards.
 - **Per-User Spoofing** — a different device per Android user / app-clone (HyperOS, One UI, work profiles); each clone gets its own derived Android ID / serial / advertising ID / IMEI. The app picker's **Apps for** drawer finds clones automatically.
 - **CPU Spoofing** `FREE` — report flagship-class silicon for apps that gate features on the chipset.
-- **GPU Spoofing** `PRO` ⚠️ — OpenGL renderer/vendor + Vulkan device name, per app.
+- **GPU Spoofing** `PRO` — per app, two modes. **Stealth** (Qualcomm Adreno phones) changes the OpenGL and Vulkan GPU name, then unloads. **Full** ⚠️ also fakes the vendor, versions and other GPU values, but stays resident.
+- **/sys CPU + GPU** `PRO` ⚠️ — makes the raw `/sys` core count and GPU model match your CPU and GPU spoofs, for apps that skip the normal APIs.
 - **Refresh-Rate Spoof** `FREE` ⚠️ — a custom panel refresh rate (120 / 144 / 165 Hz) plus the full supported-modes list.
 - **Sensor Spoof** `PRO` ⚠️ — a per-app sensor-list fingerprint (name + vendor) so sensor-hashing anti-fraud SDKs see a consistent device.
 
@@ -60,7 +61,7 @@ are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, 
 
 - **Prop + Android ID** `PRO` — stealth copy-on-write prop spoof (fingerprint, build props) and per-app Android ID. *(CPU, device profiles, Build/serial and block-CPU stay `FREE`.)*
 - **IMEI / Device ID** `PRO` — fake IMEI per app, or **device-wide Global IMEI** (Settings, `*#06#` and every app — runs in a separate process, no risk gate).
-- **Wi-Fi / Bluetooth MAC** `PRO` ⚠️ — a per-app fake Wi-Fi and Bluetooth MAC address: stable per app, fresh each launch, or pinned to an exact address.
+- **Wi-Fi / Bluetooth MAC** `PRO` ⚠️ — a per-app fake Wi-Fi and Bluetooth MAC address: stable per app, fresh each launch, or pinned to an exact address. Plus a device-wide **Wi-Fi MAC control** `FREE` (Settings) to set or randomize the MAC the whole system reports.
 - **Boot ID** `PRO` ⚠️ — a per-app `/proc` boot_id, so a value meant to be unique-per-boot stops linking your accounts across apps.
 - **Randomize IDs Each Launch** `PRO` — re-roll every derived ID (Android ID, serial, Advertising ID, App Set ID, GSF ID, OAID, IMEI, boot ID, MAC) on every cold launch; pair with the Random device profile for a brand-new identity each time.
 - **DRM / Widevine** `PRO` — report a higher Widevine security level (L1 / L2 / L3) and spoof the DRM device & system ID.
@@ -79,7 +80,7 @@ are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, 
 
 - **SIM / Carrier** `PRO` — carrier name, operator code (MCC/MNC) & country, per app and per SIM slot; also per-app/slot IMSI & ICCID. **Safe** mode is stealth; **Aggressive** mode is resident ⚠️.
 - **Cell Tower** `PRO` ⚠️ — a fake serving cell: area code (LAC/TAC), cell ID (CID/CI/NCI) + optional MCC/MNC, consistent across `getAllCellInfo`.
-- **GPS Location** `PRO` ⚠️ — put an app anywhere (135 built-in places, or custom lat/lng); covers the normal location APIs and Google's Fused/GMS provider.
+- **GPS Location** `PRO` ⚠️ — put an app anywhere (135 built-in places, or custom lat/lng); covers the normal location APIs and Google's Fused/GMS provider. Also hides the nearby Wi-Fi and cell scans (and blocks raw GNSS) that map services use to work out your real position, so the fake location can't be triangulated around — your own Wi-Fi and data keep working.
 - **Per-App Proxy** `PRO` — route one app through your own SOCKS5 / HTTP / SOCKS4 proxy (kernel-level, no interface the app can see, ban-safe). Pair with a matching SIM/region so device, SIM and IP agree.
 - **Timezone + Language** `FREE` — a per-app timezone and language/region (BCP-47); apps read and even render in the fake locale. *(stealth, system-side)*
 
@@ -101,8 +102,10 @@ are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, 
 
 - **Privacy Hides** — **Hide VPN** (Java + native, pairip-safe) `FREE` · **Mock-Location hide** `PRO` · **Hide Developer Options + USB debugging** `FREE` — pass the checks banking / privacy apps run.
 - **Screenshot + Storage** `FREE` — disable **FLAG_SECURE** device-wide to capture apps that block it (banking, chat, wallets); **No Storage Restrict** re-enables picking Android/data, obb, the SD-card root and Download in the file picker.
+- **Keep Overlay Windows** `FREE` — keep your floating / overlay apps visible in apps that hide every other window while they're open (the `HIDE_OVERLAY_WINDOWS` API), and hide the overlay from apps that detect a covering window through obscured touch events (for example Trust Wallet), so they stop warning or blocking. Device-wide, in Settings.
 - **Install Patches** `FREE` — install modified / re-signed / downgraded APKs: disable signature verification, allow downgrade, skip the install verifier (Play Protect scan), allow compressed `resources.arsc`. *(system_server — this lowers a real security boundary; only install APKs you trust.)*
 - **Concurrent Mic** `FREE` 🏆 — **the only module that lets two apps use the microphone at the same time** (a game's voice chat + a screen recorder, or recording while on a call). Android normally silences one capturer; COPG stops that device-wide. *(out-of-process, audio server, no reboot)*
+- **Record Internal Audio** `FREE` — a screen recorder can capture apps that normally block it, like Discord, AI voice chats and Spotify (not normal phone calls). *(out-of-process, audio server, no reboot)*
 
 </details>
 
@@ -110,6 +113,7 @@ are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, 
 <summary><b>🎛️ Comfort Tweaks</b></summary>
 
 - **Per-App Comfort Tweaks** `FREE` — auto Do-Not-Disturb, disable auto-brightness, keep screen on, stop logging, and a per-app screen DPI — applied only while a tagged game is active, then restored.
+- **Spoof Templates** — save an app's spoof settings under a name and apply them to any other apps in one go; each app still gets its own IDs.
 
 </details>
 

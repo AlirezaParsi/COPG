@@ -4,6 +4,39 @@
 #### **Telegram Channel**:
 - https://t.me/COPG_module
 ---
+## v7.9.5
+*Record the sound of apps that block it, a stealth GPU mode that leaves nothing inside the app, spoof templates you can apply to any app, a new /sys spoof for apps that read the real CPU and GPU there, a per-app proxy that works with every login and with HTTP and SOCKS4, and a much faster WebUI start on older phones.*
+
+### New
+*   **Record Internal Audio** (global, FREE). Lets a screen recorder capture the sound of apps that normally block it, like Discord, AI voice chats and Spotify. Normal phone calls are not covered. To record your own voice at the same time, also turn on Concurrent Mic. On some phones it adds about 20-40 ms of playback delay in voice apps and can change the call volume while it is on; it all goes back when you turn it off. In Settings, no reboot.
+*   **Stealth GPU mode.** GPU Spoof now has two modes. **Stealth** changes only the GPU name (OpenGL and Vulkan) before the app starts, then COPG unloads, so no hook stays in the app. It works on phones with a Qualcomm Adreno GPU, with plain Adreno names like Adreno 830, and is the default there. **Full** is the old mode with every GPU value; it stays loaded and keeps its warning. Stealth lowers the ban risk, it does not remove it. PRO.
+*   **/sys CPU + GPU** (`sysfs`). Some apps skip the normal checks and read the CPU core count and GPU model from raw `/sys` files. This makes those files match your CPU and GPU spoofs, so turn those on too. PRO, behind the "use at your own risk" warning.
+*   **Spoof templates.** Save an app's spoof settings under a name, then long-press apps in the Library and apply the template to all of them. Pinned IDs are not saved, so each app still gets its own. Templates survive updates.
+*   **More chip props in device profiles.** The Advanced group can now set the arch, board platform, chipname, EGL, gralloc and ISA variant props, so apps that read them no longer see your real chip. They apply to apps with COW Prop Spoof or getprop Consistency on.
+
+### Per-app proxy
+*   **HTTP and SOCKS4 proxies resolve names again.** These proxy types cannot carry normal DNS traffic, so lookups failed while one was in use. DNS now goes through them over TCP. Your proxy must allow port 53; if sites still do not open, use SOCKS5.
+*   **Any username and password works.** A login with a space, a quote or a backslash was cut short or stopped the proxy from starting, and a username without a password was sent wrong. If you already have a proxy like that, open it and save it once after updating.
+*   **Works on phones with an old kernel.** On a Linux 3.18 kernel, for example the Pixel 1 on Android 10, the proxy never started and apps kept using the real connection.
+*   **No real-IP leak while the proxy restarts.** If the proxy engine crashed, apps could go out on your real connection until it was back. They now wait for the proxy.
+
+### Fixes
+*   **DRM spoof.** A Widevine read that fails on your phone now still fails, instead of returning a made-up value, and the provisioning ID is covered too.
+*   **Add SIM works on Android 14 and newer.** Apps that refuse to open without a SIM card could still see the slot as empty. They now see a ready SIM.
+*   **MAC and Boot ID spoofs** could break apps that create temporary files. Fixed.
+*   **Keep Overlay Windows** could turn itself off when you changed another global option. Fixed.
+*   **Edit together** now says clearly that it replaces the spoof settings of every selected app.
+
+### WebUI
+*   **Much faster start.** Opening the WebUI now runs 12 root commands instead of 117, and slow checks run in the background, so older phones no longer freeze.
+*   **Every option explains itself.** Global options on the Device tab have a (!) that says what they do and whether they need a reboot.
+*   **New COPG icon**, and the selection bar no longer runs off narrow screens.
+
+### Under the hood
+*   Early support for Android 18 Beta 2.
+*   Bug reports now include the audio and DRM system files needed to fix ROM-specific problems.
+
+---
 ## v7.8.3
 *Keep your floating apps visible even in apps that try to hide or detect them, global Wi-Fi MAC control, the sensor, DRM and getprop spoofs now also cover apps that read those values with native code, and the per-app proxy recovers on its own instead of dying under heavy uploads.*
 
