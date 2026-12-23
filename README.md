@@ -41,7 +41,7 @@ are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, 
 
 ## 🧰 Features
 
-> **Legend** — `FREE` no license · `PRO` license-unlocked · ⚠️ **risk-gated**: a resident (detectable) hook behind an in-app *use-at-your-own-risk* warning — **never for anti-cheat games**. Everything unmarked is **stealth** — the module unloads before the app runs, so nothing of COPG stays mapped in memory.
+> **Legend** — `FREE` no license · `PRO` license-unlocked · ⚠️ **risk-gated**: detectable, behind an in-app *use-at-your-own-risk* warning — **never for anti-cheat games**. Everything unmarked is **stealth**.
 
 <details>
 <summary><b>🎯 Device &amp; Hardware</b></summary>
@@ -49,8 +49,8 @@ are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, 
 - **Device Spoofing** `FREE` — per-app Build profile: brand, model, fingerprint, SDK, baseband, serial + 12 extra Build fields, so each app sees the exact flagship it rewards.
 - **Per-User Spoofing** — a different device per Android user / app-clone (HyperOS, One UI, work profiles); each clone gets its own derived Android ID / serial / advertising ID / IMEI. The app picker's **Apps for** drawer finds clones automatically.
 - **CPU Spoofing** `FREE` — report flagship-class silicon for apps that gate features on the chipset.
-- **GPU Spoofing** `PRO` — per app, two modes. **Stealth** (Qualcomm Adreno phones) changes the OpenGL and Vulkan GPU name, then unloads. **Full** ⚠️ also fakes the vendor, versions and other GPU values, but stays resident.
-- **/sys CPU + GPU** `PRO` ⚠️ — makes the raw `/sys` core count and GPU model match your CPU and GPU spoofs, for apps that skip the normal APIs.
+- **GPU Spoofing** `PRO` — per app, two modes. **Stealth** (Qualcomm Adreno phones) changes the GPU name with a lower ban risk. **Full** ⚠️ also fakes the vendor, versions and other GPU values.
+- **/sys CPU + GPU** `PRO` ⚠️ — for apps that still show your real CPU or GPU with the spoofs on.
 - **Refresh-Rate Spoof** `FREE` ⚠️ — a custom panel refresh rate (120 / 144 / 165 Hz) plus the full supported-modes list.
 - **Sensor Spoof** `PRO` ⚠️ — a per-app sensor-list fingerprint (name + vendor) so sensor-hashing anti-fraud SDKs see a consistent device.
 
@@ -59,8 +59,8 @@ are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, 
 <details>
 <summary><b>🧬 Identity &amp; Fingerprint</b></summary>
 
-- **Prop + Android ID** `PRO` — stealth copy-on-write prop spoof (fingerprint, build props) and per-app Android ID. *(CPU, device profiles, Build/serial and block-CPU stay `FREE`.)*
-- **IMEI / Device ID** `PRO` — fake IMEI per app, or **device-wide Global IMEI** (Settings, `*#06#` and every app — runs in a separate process, no risk gate).
+- **Prop + Android ID** `PRO` — stealth prop spoof (fingerprint, build props) and per-app Android ID. *(CPU, device profiles, Build/serial and block-CPU stay `FREE`.)*
+- **IMEI / Device ID** `PRO` — fake IMEI per app, or **device-wide Global IMEI** (Settings, `*#06#` and every app, no risk gate).
 - **Wi-Fi / Bluetooth MAC** `PRO` ⚠️ — a per-app fake Wi-Fi and Bluetooth MAC address: stable per app, fresh each launch, or pinned to an exact address. Plus a device-wide **Wi-Fi MAC control** `FREE` (Settings) to set or randomize the MAC the whole system reports.
 - **Boot ID** `PRO` ⚠️ — a per-app `/proc` boot_id, so a value meant to be unique-per-boot stops linking your accounts across apps.
 - **Randomize IDs Each Launch** `PRO` — re-roll every derived ID (Android ID, serial, Advertising ID, App Set ID, GSF ID, OAID, IMEI, boot ID, MAC) on every cold launch; pair with the Random device profile for a brand-new identity each time.
@@ -69,43 +69,43 @@ are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, 
 - **App Set ID** `PRO` ⚠️ — each app its own Google App Set ID (auto per-app, or pin a UUID).
 - **GSF ID** `PRO` ⚠️ — each app its own Google Services Framework (GSF) ID, the 64-bit check-in anchor separate from Android ID (auto per-app, or pin a value).
 - **OAID** `PRO` ⚠️ — each app its own OAID, the Chinese-ecosystem MSA advertising / tracking ID read from Huawei / Xiaomi / vivo / OPPO / ASUS / Lenovo identifier providers (auto per-app, or pin a UUID).
-- **Wallpaper ID** `PRO` — a per-app wallpaper ID, a data-clear-surviving link signal fraud SDKs read. *(stealth, system_server)*
-- **getprop Consistency** `PRO` ⚠️ — make an app's child `getprop` return the same spoofed values as the API, so the cross-check lines up (pair with the COW prop spoof).
-- **Google Account** `PRO` — a different Google-account list per app: hide all accounts, or one fake email per persona. *(stealth, system_server — beats DoorDash / Forter linking)*
+- **Wallpaper ID** `PRO` — a per-app wallpaper ID, a data-clear-surviving link signal fraud SDKs read. *(stealth)*
+- **getprop Consistency** `PRO` ⚠️ — keeps the spoofed props consistent for apps that cross-check them (pair with the prop spoof).
+- **Google Account** `PRO` — a different Google-account list per app: hide all accounts, or one fake email per persona. *(stealth — beats DoorDash / Forter linking)*
 
 </details>
 
 <details>
 <summary><b>📡 Network &amp; Location</b></summary>
 
-- **SIM / Carrier** `PRO` — carrier name, operator code (MCC/MNC) & country, per app and per SIM slot; also per-app/slot IMSI & ICCID. **Safe** mode is stealth; **Aggressive** mode is resident ⚠️.
-- **Cell Tower** `PRO` ⚠️ — a fake serving cell: area code (LAC/TAC), cell ID (CID/CI/NCI) + optional MCC/MNC, consistent across `getAllCellInfo`.
-- **GPS Location** `PRO` ⚠️ — put an app anywhere (135 built-in places, or custom lat/lng); covers the normal location APIs and Google's Fused/GMS provider. Also hides the nearby Wi-Fi and cell scans (and blocks raw GNSS) that map services use to work out your real position, so the fake location can't be triangulated around — your own Wi-Fi and data keep working.
-- **Per-App Proxy** `PRO` — route one app through your own SOCKS5 / HTTP / SOCKS4 proxy (kernel-level, no interface the app can see, ban-safe). Pair with a matching SIM/region so device, SIM and IP agree.
-- **Timezone + Language** `FREE` — a per-app timezone and language/region (BCP-47); apps read and even render in the fake locale. *(stealth, system-side)*
+- **SIM / Carrier** `PRO` — carrier name, operator code (MCC/MNC) & country, per app and per SIM slot; also per-app/slot IMSI & ICCID. **Safe** mode is stealth; **Aggressive** mode is detectable ⚠️.
+- **Cell Tower** `PRO` ⚠️ — a fake serving cell: area code (LAC/TAC), cell ID (CID/CI/NCI) + optional MCC/MNC.
+- **GPS Location** `PRO` ⚠️ — put an app anywhere (135 built-in places, or custom lat/lng); works with map services too, and your own Wi-Fi and data keep working.
+- **Per-App Proxy** `PRO` — route one app through your own SOCKS5 / HTTP / SOCKS4 proxy (no VPN the app can see, ban-safe). Pair with a matching SIM/region so device, SIM and IP agree.
+- **Timezone + Language** `FREE` — a per-app timezone and language/region (BCP-47); apps read and even render in the fake locale. *(stealth)*
 
 </details>
 
 <details>
 <summary><b>🧩 App &amp; System</b></summary>
 
-- **Play Source + PairIP Bypass** `PRO` — make an app look Play-installed and block Google's PairIP license check, so paid/locked apps open. *(stealth, out-of-app)*
-- **Tensor Feature Unlock** `PRO` — chosen apps see Google's Pixel **Tensor** system features (Tensor-gated AI). *(stealth, system_server)*
+- **Play Source + PairIP Bypass** `PRO` — make an app look Play-installed and block Google's PairIP license check, so paid/locked apps open. *(stealth)*
+- **Tensor Feature Unlock** `PRO` — chosen apps see Google's Pixel **Tensor** system features (Tensor-gated AI). *(stealth)*
 - **WebView User-Agent** `PRO` — give any WebView app its own browser User-Agent, from a reusable named profile.
 - **WebView Canvas** `PRO` ⚠️ — per-app stable canvas-fingerprint noise (including iframes); breaks canvas tracking. *(WebGL is covered by GPU spoof.)*
-- **Fake Uptime** `PRO` — make an app think the device has run for days (Java + native readers), useful against anti-fraud / referral flows.
+- **Fake Uptime** `PRO` — make an app think the device has run for days, useful against anti-fraud / referral flows.
 
 </details>
 
 <details>
 <summary><b>🔒 Privacy &amp; Unlocks</b></summary>
 
-- **Privacy Hides** — **Hide VPN** (Java + native, pairip-safe) `FREE` · **Mock-Location hide** `PRO` · **Hide Developer Options + USB debugging** `FREE` — pass the checks banking / privacy apps run.
+- **Privacy Hides** — **Hide VPN** (pairip-safe) `FREE` · **Mock-Location hide** `PRO` · **Hide Developer Options + USB debugging** `FREE` — pass the checks banking / privacy apps run.
 - **Screenshot + Storage** `FREE` — disable **FLAG_SECURE** device-wide to capture apps that block it (banking, chat, wallets); **No Storage Restrict** re-enables picking Android/data, obb, the SD-card root and Download in the file picker.
-- **Keep Overlay Windows** `FREE` — keep your floating / overlay apps visible in apps that hide every other window while they're open (the `HIDE_OVERLAY_WINDOWS` API), and hide the overlay from apps that detect a covering window through obscured touch events (for example Trust Wallet), so they stop warning or blocking. Device-wide, in Settings.
-- **Install Patches** `FREE` — install modified / re-signed / downgraded APKs: disable signature verification, allow downgrade, skip the install verifier (Play Protect scan), allow compressed `resources.arsc`. *(system_server — this lowers a real security boundary; only install APKs you trust.)*
-- **Concurrent Mic** `FREE` 🏆 — **the only module that lets two apps use the microphone at the same time** (a game's voice chat + a screen recorder, or recording while on a call). Android normally silences one capturer; COPG stops that device-wide. *(out-of-process, audio server, no reboot)*
-- **Record Internal Audio** `FREE` — a screen recorder can capture apps that normally block it, like Discord, AI voice chats and Spotify (not normal phone calls). *(out-of-process, audio server, no reboot)*
+- **Keep Overlay Windows** `FREE` — keep your floating / overlay apps visible in apps that hide every other window while they're open, and in apps that warn about or block overlays (for example Trust Wallet), so they stop warning or blocking. Device-wide, in Settings.
+- **Install Patches** `FREE` — install modified / re-signed / downgraded APKs: disable signature verification, allow downgrade, skip the install verifier (Play Protect scan), allow compressed `resources.arsc`. *(This lowers a real security boundary; only install APKs you trust.)*
+- **Concurrent Mic** `FREE` 🏆 — **the only module that lets two apps use the microphone at the same time** (a game's voice chat + a screen recorder, or recording while on a call). Android normally silences one capturer; COPG stops that device-wide. *(no reboot)*
+- **Record Internal Audio** `FREE` — a screen recorder can capture apps that normally block it, like Discord, AI voice chats and Spotify (not normal phone calls). *(no reboot)*
 
 </details>
 
@@ -262,7 +262,7 @@ Package **tags** are colon suffixes — e.g. `:cpu=<model>` (CPU spoof + pick th
 `:sensor` (sensor‑roster spoof), `:webfp` (WebView canvas spoof), `:tensorfeat` (Pixel Tensor features),
 `:gps=<lat>,<lng>` (GPS location), `:proxy` (per‑app proxy),
 `:mac` / `:btmac` (Wi‑Fi / Bluetooth MAC), `:bootid` (boot ID), `:randid` (randomize IDs each launch),
-`:mock` (mock‑location hide), `:vpn` / `:vpnn` (VPN hide · in‑app / + native), `:hidedev` (hide developer options),
+`:mock` (mock‑location hide), `:vpn` / `:vpnn` (VPN hide), `:hidedev` (hide developer options),
 `:blocked` (force real CPU), `:dnd` / `:dab` / `:kso` / `:nolog` / `:dpi=<n>` (comfort tweaks).
 
 </details>
