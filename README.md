@@ -46,7 +46,7 @@ are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, 
 <details>
 <summary><b>🎯 Device &amp; Hardware</b></summary>
 
-- **Device Spoofing** `FREE` — per-app Build profile: brand, model, fingerprint, SDK, baseband, serial + 12 extra Build fields, so each app sees the exact flagship it rewards.
+- **Device Spoofing** `FREE` — per-app Build profile: brand, model, fingerprint, SDK, baseband, serial, phone name + 12 extra Build fields, so each app sees the exact flagship it rewards.
 - **Per-User Spoofing** — a different device per Android user / app-clone (HyperOS, One UI, work profiles); each clone gets its own derived Android ID / serial / advertising ID / IMEI. The app picker's **Apps for** drawer finds clones automatically.
 - **CPU Spoofing** `FREE` — report flagship-class silicon for apps that gate features on the chipset.
 - **GPU Spoofing** `PRO` — per app, two modes. **Stealth** (Qualcomm Adreno phones) changes the GPU name with a lower ban risk. **Full** ⚠️ also fakes the vendor, versions and other GPU values.

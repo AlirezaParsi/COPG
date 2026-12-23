@@ -4,6 +4,21 @@
 #### **Telegram Channel**:
 - https://t.me/COPG_module
 ---
+## v7.9.6
+*Important update if you are on v7.9.5: many options did nothing in that version. This one fixes them, makes proxies entered by name work, and lets apps see your spoofed phone's name.*
+
+### Fixes
+*   **Options that did nothing in v7.9.5 work again.** This affected most System-Server Spoofs and several per-app options, for example screenshot unlock, Keep Overlay Windows, CorePatch and the in-app VPN hide. Device profiles, props, CPU and GPU were not affected. Reboot once after updating.
+*   **Per-app proxy: a proxy entered by name works.** Before, only a proxy entered as an IP address could connect on many phones.
+*   **Tweaks** (Do Not Disturb, auto-brightness, keep screen on, stop logging). Saving in the WebUI could crash the service behind them, and it now uses less power.
+*   **Uninstalling COPG** puts your own brightness, screen timeout, Do Not Disturb and DPI back first.
+*   **Canvas fingerprint.** A randomized seed was ignored. If you already have one, open that app and save it once after updating.
+
+### New
+*   **Phone name.** Apps on a device profile now see that phone's name instead of yours, both the device name and the Bluetooth name. The Bluetooth name needs System-Server Spoofs on. Apps on the Random profile still see your real Bluetooth name. FREE.
+*   **Spoof templates can keep exact IDs.** When you save a template you can now keep that app's IDs, instead of each app getting its own. Apps that share IDs can be linked to each other.
+
+---
 ## v7.9.5
 *Record the sound of apps that block it, a stealth GPU mode with a lower ban risk, spoof templates you can apply to any app, a CPU and GPU spoof for apps that skip the normal checks, a per-app proxy that works with every login and with HTTP and SOCKS4, and a much faster WebUI start on older phones.*
 
