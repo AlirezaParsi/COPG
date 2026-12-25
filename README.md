@@ -63,6 +63,7 @@ are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, 
 - **IMEI / Device ID** `PRO` — fake IMEI per app, or **device-wide Global IMEI** (Settings, `*#06#` and every app, no risk gate).
 - **Wi-Fi / Bluetooth MAC** `PRO` ⚠️ — a per-app fake Wi-Fi and Bluetooth MAC address: stable per app, fresh each launch, or pinned to an exact address. Plus a device-wide **Wi-Fi MAC control** `FREE` (Settings) to set or randomize the MAC the whole system reports.
 - **Boot ID** `PRO` ⚠️ — a per-app `/proc` boot_id, so a value meant to be unique-per-boot stops linking your accounts across apps.
+- **File Dates** `PRO` ⚠️ — different dates for the system files an app can see, for apps that recognise your phone by them even after a reinstall.
 - **Randomize IDs Each Launch** `PRO` — re-roll every derived ID (Android ID, serial, Advertising ID, App Set ID, GSF ID, OAID, IMEI, boot ID, MAC) on every cold launch; pair with the Random device profile for a brand-new identity each time.
 - **DRM / Widevine** `PRO` — report a higher Widevine security level (L1 / L2 / L3) and spoof the DRM device & system ID.
 - **Advertising ID** `PRO` — each app its own Google Advertising ID (auto per-app, or pin a UUID).
@@ -104,6 +105,7 @@ are otherwise gated to specific hardware. It pairs that with a **CPU spoofer**, 
 - **Screenshot + Storage** `FREE` — disable **FLAG_SECURE** device-wide to capture apps that block it (banking, chat, wallets); **No Storage Restrict** re-enables picking Android/data, obb, the SD-card root and Download in the file picker.
 - **Keep Overlay Windows** `FREE` — keep your floating / overlay apps visible in apps that hide every other window while they're open, and in apps that warn about or block overlays (for example Trust Wallet), so they stop warning or blocking. Device-wide, in Settings.
 - **Install Patches** `FREE` — install modified / re-signed / downgraded APKs: disable signature verification, allow downgrade, skip the install verifier (Play Protect scan), allow compressed `resources.arsc`. *(This lowers a real security boundary; only install APKs you trust.)*
+- **Installer Details** `FREE` — the system install window shows the package name, both versions, upgrade / downgrade / reinstall, signature match, the app that started the install, SDK versions, size and file path. You choose the lines.
 - **Concurrent Mic** `FREE` 🏆 — **the only module that lets two apps use the microphone at the same time** (a game's voice chat + a screen recorder, or recording while on a call). Android normally silences one capturer; COPG stops that device-wide. *(no reboot)*
 - **Record Internal Audio** `FREE` — a screen recorder can capture apps that normally block it, like Discord, AI voice chats and Spotify (not normal phone calls). *(no reboot)*
 

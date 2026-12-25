@@ -4,6 +4,21 @@
 #### **Telegram Channel**:
 - https://t.me/COPG_module
 ---
+## v7.9.7
+*The install window now tells you what you are really installing, modded apps stay after a reboot, and phones that got stuck at boot with COPG start again.*
+
+### New
+*   **Installer Details** (global, FREE). When you install, update or uninstall an app, the system window now shows the package name, the old and new version, if it is an upgrade, a downgrade or a reinstall, if the signature matches the installed app, which app started the install, SDK versions, size, file path and user. Green is good, red is a warning. Tap the option to choose which lines you want. Works with the standard Android installer, and with the China versions of HyperOS and ColorOS when you install or update. Other installers may show nothing. No reboot needed. Thanks to InstallerPlus for the idea.
+*   **File Dates.** Some apps recognise your phone by the dates of its system files, even after you clear their data or reinstall them. This gives the app different dates. PRO, behind the "use at your own risk" warning.
+*   **New banner.**
+
+### Fixes
+*   **Install Patches: modded apps stay after a reboot.** Before, Android could delete them at the next start. With Allow downgrade on, an older version of a system app, for example your launcher, stays too.
+*   **Phone stuck at boot.** On ROMs with broken DRM, often ports, the phone could hang while starting after COPG was installed.
+*   **Per-app proxy and v2rayNG.** Saving something in COPG could cut a running v2rayNG tunnel in TPROXY mode.
+*   **PRO license.** If your phone's date was once far in the future, a valid license could stay expired.
+
+---
 ## v7.9.6
 *Important update if you are on v7.9.5: many options did nothing in that version. This one fixes them, makes proxies entered by name work, and lets apps see your spoofed phone's name.*
 
