@@ -2,15 +2,16 @@
 
 <img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/JSON/module/banner.png" width="640" alt="COPG, Advanced Android Customization and Spoofing" />
 
-### 一部手机，任你变身。
+# COPG — 安卓高级定制与伪装
 
-COPG 是一款面向已 root 安卓设备的 Zygisk 模块。选一个应用，选一台设备，应用看到的就是那台手机。<br>
-游戏帧率更高，真实 ID 留给自己，还能做到安卓一直不让你做的事。
+**一个强大的平台，支持设备与应用伪装、系统级控制以及高级 ROM 功能。**
+
+按应用伪装设备、CPU、GPU、Android ID、IMEI、SIM 和 GPS · 解锁游戏 120 FPS
 
 [![Version](https://img.shields.io/github/v/release/AlirezaParsi/COPG?style=for-the-badge&color=2378CF&labelColor=14161B&label=version)](https://github.com/AlirezaParsi/COPG/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/AlirezaParsi/COPG/total?style=for-the-badge&color=2378CF&labelColor=14161B)](https://github.com/AlirezaParsi/COPG/releases)
 [![Stars](https://img.shields.io/github/stars/AlirezaParsi/COPG?style=for-the-badge&color=2378CF&labelColor=14161B)](https://github.com/AlirezaParsi/COPG)
-[![Android](https://img.shields.io/badge/Android-9%2B-2378CF?style=for-the-badge&labelColor=14161B)](#install)
+[![Android](https://img.shields.io/badge/Android-9%2B-2378CF?style=for-the-badge&labelColor=14161B)](#安装)
 
 **[免费下载](https://github.com/AlirezaParsi/COPG/releases/latest)** · **[获取 PRO](https://copg.my/pricing)** · **[copg.my](https://copg.my)** · **[Telegram](https://t.me/COPG_module)**
 
@@ -18,23 +19,25 @@ COPG 是一款面向已 root 安卓设备的 Zygisk 模块。选一个应用，�
 
 </div>
 
-<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/hero.png" alt="COPG's home page and its library of ready phones" />
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/hero.png" alt="COPG 机型伪装模块：仪表盘与机型库" />
 
-下载量已超过 127,000 次。支持 KernelSU、Magisk 和 APatch，所有设置都在手机上完成，给应用换一台设备无需重启。
+COPG 是一款面向已 root 安卓手机的 **机型伪装模块**，基于 Zygisk，支持 **Magisk、KernelSU 和 APatch**。选一个应用，选一台设备，应用看到的就是另一部手机：不同的机型、不同的设备 ID、不同的位置。所有设置都在手机上完成，修改无需重启。下载量已超过 127,000 次。
 
-## 为你的游戏
+## 解锁游戏 120 帧（120 FPS）
 
-<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/games.png" alt="The library with games that are set up already" />
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/games.png" alt="已配置帧率解锁的游戏：使命召唤手游、无尽对决、Free Fire 等" />
 
-你的屏幕支持 120 Hz，芯片也跑得动，游戏却只给你 60，因为你的手机不在它的名单里。COPG 把它加进去。
+你的屏幕支持 120 Hz，芯片也跑得动，游戏却只给你 60，因为你的手机不在它的名单里。COPG 让游戏看到一台在名单里的设备。
 
-70 多款游戏和应用已预先配置好。安装，重启一次，开玩。
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/fps.png" alt="FPS 解锁：之前 60 FPS，伪装设备后 120 FPS 已开放" />
+
+一个模块解锁 PUBG Mobile、BGMI、使命召唤手游、Free Fire、三角洲行动等游戏的帧率。70 多款游戏和应用已预先配置好。安装，重启一次，开玩。
 
 | 游戏 | 解锁内容 |
 | :--- | :--- |
-| **Call of Duty: Mobile** | 120 FPS（多人 / 大逃杀） |
+| **Call of Duty: Mobile（使命召唤手游）** | 120 FPS（多人 / 大逃杀） |
 | **PUBG Mobile, BGMI** | 120 FPS、触感反馈 |
-| **Mobile Legends: Bang Bang** | 144 FPS |
+| **Mobile Legends: Bang Bang（MLBB）** | 144 FPS |
 | **Free Fire, Free Fire MAX** | 144 FPS |
 | **Delta Force** | 120 FPS、高清画质 |
 | **Fortnite** | 120 FPS |
@@ -48,64 +51,66 @@ COPG 是一款面向已 root 安卓设备的 Zygisk 模块。选一个应用，�
 
 游戏时，COPG 还能自动开启勿扰、保持亮屏、关闭自动亮度并调整屏幕 DPI。退出游戏，一切恢复原样。
 
-## 为你的应用
+## 按应用伪装设备
 
-<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/editor.png" alt="Setting the device, processor and graphics chip for one app" />
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/editor.png" alt="为单个应用设置设备、CPU 和 GPU 伪装" />
 
-从机型库里选一台：红魔、ROG、Galaxy、Pixel、小米、一加等等。也可以自己创建、用代码分享，或让 COPG 每次启动都生成一台新的。从处理器到浏览器标识，想改多细都行。
+修改应用看到的机型。从机型库里选一台：红魔、ROG、Galaxy、Pixel、小米、一加等等。也可以自己创建、用代码分享，或让 COPG 每次启动都生成一台新的。其余信息也能伪装：CPU、GPU、安卓版本、序列号、Build 属性、传感器和浏览器 User-Agent。
 
-一个应用配置好了？存成模板，一键套用到其他应用。应用分身和工作资料也能拥有各自的手机。
+一个应用配置好了？存成模板，一键套用到其他应用。应用分身和工作资料可以使用与原应用不同的机型和设备 ID。
 
-## 为你的隐私
+## 伪造 Android ID、IMEI 等设备 ID
 
-<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/ids.png" alt="Three apps on one phone, each sees another device and other IDs" />
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/ids.png" alt="同一部手机上的三个应用，各自看到不同的设备和 ID" />
 
-清除数据并不会让应用忘记你。手机的许多 ID 不会变，而应用会读取它们。有了 COPG，每个应用都有自己的一套：Android ID、广告 ID、序列号、IMEI、Wi-Fi 和蓝牙地址等等。可以固定不变，也可以每次启动都换新。这部分属于 PRO。
+清除数据并不会让应用忘记你。手机的许多 ID 不会变，而应用会读取它们。COPG 为每个应用提供独立的伪造设备 ID：可修改 Android ID、IMEI、广告 ID（GAID）、GSF ID、OAID、Wi-Fi 和蓝牙 MAC 地址、DRM ID 等等。可以固定不变，也可以每次启动随机化。这部分属于 PRO。
 
-<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/places.png" alt="One app gets a location in Paris, with the time zone and language that fit" />
+## 虚拟定位、SIM 与运营商伪装
 
-位置、时区、语言、运营商、基站和代理，都可以只对一个应用生效。内置 135 个地点，也可以输入自己的坐标，手机其他部分不受影响。时区和语言免费，其余属于 PRO。
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/places.png" alt="单个应用的虚拟定位，时区和语言相匹配" />
 
-## 安卓说不行的，这里都行
+虚拟 GPS 定位、SIM 与运营商、基站、时区、语言和代理，都可以只对一个应用生效。内置 135 个地点，也可以输入自己的坐标，其他应用读到的仍是真实信息。时区和语言免费，其余属于 PRO。
 
-<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/free.png" alt="Switches for the whole phone" />
+## 并发麦克风、截图与系统解锁
+
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/free.png" alt="并发麦克风、禁用 FLAG_SECURE、录制内部音频、安装补丁" />
 
 以下功能对整部手机生效，全部免费。
 
-- **两个应用同时使用麦克风。** 一边用游戏语音，一边录屏录下自己的声音。据我们所知，没有其他模块能做到。
-- **随处截图**，包括禁止截图的应用。
-- **录制内部声音**，包括 Discord、Spotify、AI 语音等禁止录制的应用。不包括普通电话。
-- **想装就装。** 用旧版本覆盖新版本，或安装他人签名的应用。这会去掉一道真正的安全保护，请只安装你信任的 APK。
-- **看清你在装什么。** 安装窗口会显示包名、新旧版本、签名以及由谁发起。
-- **选择任意文件夹**，文件选择器里也能选 Android/data、obb 和 Download。
-- **保留悬浮窗**，即使应用会隐藏或拒绝它们。
+- **并发麦克风。** 两个应用同时使用麦克风，一边用游戏语音，一边录屏录下自己的声音。据我们所知，没有其他模块能做到。
+- **禁用 FLAG_SECURE。** 在禁止截图的应用里也能截图和录屏。
+- **录制内部音频**，包括 Discord、Spotify、AI 语音等禁止录制的应用。不包括普通电话。
+- **安装补丁。** 禁用签名验证，降级应用，安装修改过或重签名的 APK。这会去掉一道真正的安全保护，请只安装你信任的 APK。
+- **安装详情。** 安装窗口会显示包名、新旧版本、签名以及由谁发起。
+- **解除存储限制。** 在文件选择器里选择 Android/data、obb 和 Download。
+- **保留悬浮窗。** 即使应用会隐藏或拒绝它们。
 
-## 效果看得见
+## Hook Status 与 WebUI
 
-<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/proof.png" alt="Hook Status shows what each app was told" />
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/proof.png" alt="Hook Status 显示每个应用读到的值" />
 
-打开 Hook Status，就能看到应用实际得到了什么、是哪个应用、在什么时候。不用猜。
+打开 Hook Status，就能看到应用实际读到了哪些伪装值、是哪个应用、在什么时候。
 
-<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/looks.png" alt="The control panel in five looks" />
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/looks.png" alt="WebUI 的五种外观" />
 
-而且很好看。两种风格，浅色、深色和纯黑，自选强调色，11 种语言，一键备份。
+WebUI 有两种风格，浅色、深色和 AMOLED，自选强调色，11 种语言，支持备份与同步。
 
 ## 免费版与 PRO
 
-**免费版不是试用版。** 没有期限，没有广告，已满足大多数人的需要。**PRO 留给想掌控每一个数值的人。**
+**免费版不是试用版。** 没有期限，没有广告，已满足大多数人的需要。**PRO 增加 ID、GPU、SIM 与定位伪装。**
 
 | | 免费 | PRO |
 | :--- | :---: | :---: |
-| 每个应用的设备、机型库、随机机型 | ✓ | ✓ |
-| 处理器、刷新率、时区、语言 | ✓ | ✓ |
-| 麦克风、截图、内部声音、安装选项 | ✓ | ✓ |
+| 按应用伪装设备、机型库、随机机型 | ✓ | ✓ |
+| CPU、刷新率、时区与语言伪装 | ✓ | ✓ |
+| 并发麦克风、截图、内部音频、安装补丁 | ✓ | ✓ |
 | 每个应用的勿扰、亮度、亮屏和 DPI | ✓ | ✓ |
 | 隐藏 VPN 和开发者选项 | ✓ | ✓ |
-| GPU 和传感器 | | ✓ |
-| 每个应用独立 ID，或每次启动换新 | | ✓ |
-| IMEI、SIM 与运营商、基站 | | ✓ |
-| 位置，以及每个应用的代理 | | ✓ |
-| DRM 等级、Google 账号、浏览器标识 | | ✓ |
+| GPU 与传感器伪装 | | ✓ |
+| 按应用的 Android ID、广告 ID、MAC 等，或每次启动随机化 | | ✓ |
+| IMEI、SIM、运营商与基站伪装 | | ✓ |
+| GPS 定位伪装、按应用代理 | | ✓ |
+| DRM 等级、Google 账号、WebView User-Agent | | ✓ |
 | 今后新增的 PRO 功能 | | ✓ |
 
 <div align="center">
@@ -126,41 +131,41 @@ COPG 是一款面向已 root 安卓设备的 Zygisk 模块。选一个应用，�
 <summary><b>设备与硬件</b></summary>
 <br>
 
-- **设备** `FREE` 品牌、型号、指纹、安卓版本、基带、序列号、手机名称等
-- **应用分身与工作资料** 各自拥有一台手机
-- **处理器** `FREE` 应用看到的芯片
-- **GPU** `PRO` Stealth 模式只改名称，封号风险较低（高通 Adreno）；Full 模式 ⚠️ 连其他信息一起改
+- **设备伪装** `FREE` 品牌、型号、指纹、安卓版本、基带、序列号、手机名称等
+- **应用分身与工作资料** `FREE` 各自拥有一台设备
+- **CPU 伪装** `FREE` 骁龙 8 至尊版、天玑、麒麟、玄戒，或你自己的 cpuinfo
+- **GPU 伪装** `PRO` Stealth 模式只改名称，封号风险较低（高通 Adreno）；Full 模式 ⚠️ 连其他信息一起改
 - **深度 CPU 和 GPU** `PRO` ⚠️ 用于仍能识别真实芯片的应用
-- **刷新率** `FREE` ⚠️ 120、144、165 Hz 以及完整的模式列表
-- **传感器** `PRO` ⚠️ 与设备相符的传感器列表
+- **刷新率伪装** `FREE` ⚠️ 120、144、165 Hz 以及完整的模式列表
+- **传感器伪装** `PRO` ⚠️ 与设备相符的传感器列表
 
 </details>
 
 <details>
-<summary><b>各类 ID</b></summary>
+<summary><b>设备 ID</b></summary>
 <br>
 
-- **Android ID 与系统属性** `PRO`
-- **IMEI** `PRO` 单个应用 ⚠️，或整部手机统一
-- **Wi-Fi 与蓝牙地址** `PRO` ⚠️ 固定、每次启动换新或自定义。整部手机的设置在 Device 页面
-- **广告 ID** 单个应用 `PRO`，整部手机 `FREE`
+- **Android ID 与属性伪装** `PRO` 每个应用独立 ID，属性与设备一致
+- **IMEI 伪装** `PRO` 单个应用 ⚠️，或整部手机统一
+- **Wi-Fi 与蓝牙 MAC** `PRO` ⚠️ 固定、每次启动换新或自定义。整部手机的设置在 Device 页面
+- **广告 ID（GAID）** 单个应用 `PRO`，整部手机 `FREE`
 - **App Set ID、GSF ID、OAID、boot ID** `PRO` ⚠️
 - **文件日期** `PRO` ⚠️ 用于靠它识别手机的应用
 - **壁纸 ID** `PRO`
-- **DRM** `PRO` Widevine 等级与设备 ID
+- **DRM** `PRO` Widevine 等级（L1、L2、L3）与设备 ID
 - **Google 账号** `PRO` 对应用隐藏你的账号，或显示另一个地址
-- **每次启动换新 ID** `PRO`
+- **每次启动随机化 ID** `PRO`
 
 </details>
 
 <details>
-<summary><b>网络与位置</b></summary>
+<summary><b>定位、SIM 与网络</b></summary>
 <br>
 
-- **SIM 与运营商** `PRO` 每个卡槽的名称、运营商和国家。Aggressive 模式 ⚠️
-- **基站** `PRO` ⚠️
-- **位置** `PRO` ⚠️ 135 个地点或自定义坐标，地图服务同样有效
-- **单应用代理** `PRO` SOCKS5、HTTP 或 SOCKS4
+- **SIM 与运营商伪装** `PRO` 每个卡槽的名称、运营商和国家。Aggressive 模式 ⚠️
+- **基站伪装** `PRO` ⚠️
+- **GPS 定位伪装** `PRO` ⚠️ 135 个地点或自定义坐标，地图服务同样有效
+- **按应用代理** `PRO` SOCKS5、HTTP 或 SOCKS4
 - **时区与语言** `FREE`
 
 </details>
@@ -173,19 +178,19 @@ COPG 是一款面向已 root 安卓设备的 Zygisk 模块。选一个应用，�
 - **隐藏开发者选项与 USB 调试** `FREE`
 - **隐藏模拟位置** `PRO`
 - **Play 来源** `PRO` 应用认为自己安装自 Google Play
-- **Pixel 功能** `PRO` 所选应用能看到 Tensor Pixel 的功能
-- **浏览器标识与 canvas** `PRO` 用于应用内网页，canvas 为 ⚠️
-- **开机时长** `PRO` ⚠️ 应用看到的是一部已开机多日的手机
+- **Tensor 功能** `PRO` 所选应用能看到 Tensor Pixel 的功能
+- **WebView User-Agent 与 canvas** `PRO` 用于应用内网页，canvas 为 ⚠️
+- **伪造运行时长** `PRO` ⚠️ 应用看到的是一部已开机多日的手机
 
 </details>
 
 <details>
-<summary><b>整部手机</b></summary>
+<summary><b>系统与舒适化调节</b></summary>
 <br>
 
-- **两个应用同时使用麦克风** `FREE`
-- **录制内部声音** `FREE`
-- **随处截图，文件选择器可选任意文件夹** `FREE`
+- **并发麦克风** `FREE` 两个应用同时使用麦克风
+- **录制内部音频** `FREE`
+- **禁用 FLAG_SECURE、解除存储限制** `FREE`
 - **保留悬浮窗** `FREE`
 - **安装补丁、安装详情** `FREE`
 - **勿扰、自动亮度、亮屏、日志、DPI** `FREE` 按应用设置
@@ -195,7 +200,7 @@ COPG 是一款面向已 root 安卓设备的 Zygisk 模块。选一个应用，�
 
 ## 安装
 
-需要一部已 root、运行 Android 9 或更高版本的手机，以及以下任意一种 Zygisk： [Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext), [ReZygisk](https://github.com/PerformanC/ReZygisk) 或 [NeoZygisk](https://github.com/JingMatrix/NeoZygisk)。
+需要一部已 root 的手机（64 位 ARM，Android 9 或更高版本，包括 Android 15、16 和 17），以及以下任意一种 Zygisk：[Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext)、[ReZygisk](https://github.com/PerformanC/ReZygisk) 或 [NeoZygisk](https://github.com/JingMatrix/NeoZygisk)。
 
 | Root 方案 | 最低版本 |
 | :--- | :--- |
@@ -206,13 +211,25 @@ COPG 是一款面向已 root 安卓设备的 Zygisk 模块。选一个应用，�
 > [!IMPORTANT]
 > 不支持 Magisk 内置的 Zygisk，请使用上面三种之一。
 
-1. 从[最新版本](https://github.com/AlirezaParsi/COPG/releases/latest)下载 `COPG.zip`。
+1. 从[最新版本](https://github.com/AlirezaParsi/COPG/releases/latest)下载 COPG 的 zip 文件。
 2. 在 root 管理器中打开“模块”，安装该 zip，然后重启。
 3. 在 root 管理器中打开 COPG。使用 Magisk 时，请用 KSU WebUI 应用打开。
 
 也可在 [KernelSU 模块仓库](https://modules.kernelsu.org/zh-CN/modules/COPG/)和 [MMRL 仓库](https://github.com/MMRLApp/repo/tree/master/ksu/modules/COPG)获取。有新版本时 root 管理器会提示你。更新内容见[更新日志](changelog.md)。
 
 ## 常见问题
+
+<details>
+<summary><b>如何在安卓上伪装机型？</b></summary>
+<br>
+安装 COPG 并重启。在库中添加一个应用，选择它应该看到的设备并保存。彻底关闭该应用后重新打开，它看到的就是伪装的设备。
+</details>
+
+<details>
+<summary><b>可以只为一个应用修改 Android ID 或 IMEI 吗？</b></summary>
+<br>
+可以，需要 PRO。你选择的应用拥有各自的 Android ID、IMEI 等，其他应用读到的仍是真实数值。
+</details>
 
 <details>
 <summary><b>会被封号吗？</b></summary>
@@ -235,7 +252,7 @@ COPG 是一款面向已 root 安卓设备的 Zygisk 模块。选一个应用，�
 <details>
 <summary><b>如何获取 PRO？</b></summary>
 <br>
-在 <a href="https://copg.my/pricing">copg.my</a> 选择方案。在 COPG 中依次打开 Settings、License、Get License，并把显示的代码发给我们，你会收到这部手机专用的许可证。恢复出厂或更换 ROM？发来新的代码，剩余时间照样保留。
+在 <a href="https://copg.my/pricing">copg.my</a> 选择方案。在 COPG 中依次打开 Settings、License、Get device code，并把显示的代码发给我们，你会收到这部手机专用的许可证。恢复出厂或更换 ROM？发来新的代码，剩余时间照样保留。
 </details>
 
 <details>
@@ -264,20 +281,14 @@ COPG 是一款面向已 root 安卓设备的 Zygisk 模块。选一个应用，�
 
 </details>
 
-## 联系我们
+## 社区
 
-<table>
-<tr>
-<td width="50%"><a href="https://t.me/COPG_module"><img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/channel.png" alt="新消息: @COPG_module"></a></td>
-<td width="50%"><a href="https://t.me/COPG_chat"><img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/group.png" alt="交流群: @COPG_chat"></a></td>
-</tr>
-<tr>
-<td width="50%"><a href="https://t.me/AlirezaParsi"><img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/pro.png" alt="COPG PRO: @AlirezaParsi"></a></td>
-<td width="50%"><a href="mailto:support@copg.my"><img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/mail.png" alt="邮箱: support@copg.my"></a></td>
-</tr>
-</table>
-
-<p align="center"><a href="https://t.me/COPG_module">@COPG_module</a> · <a href="https://t.me/COPG_chat">@COPG_chat</a> · <a href="https://t.me/AlirezaParsi">@AlirezaParsi</a> · <a href="mailto:support@copg.my">support@copg.my</a></p>
+<p align="center">
+<a href="https://t.me/COPG_module"><img src="https://img.shields.io/badge/频道-@COPG__module-2378CF?style=for-the-badge&labelColor=14161B&logo=telegram&logoColor=white" alt="频道: @COPG_module" /></a>
+<a href="https://t.me/COPG_chat"><img src="https://img.shields.io/badge/交流群-@COPG__chat-2378CF?style=for-the-badge&labelColor=14161B&logo=telegram&logoColor=white" alt="交流群: @COPG_chat" /></a>
+<a href="https://t.me/AlirezaParsi"><img src="https://img.shields.io/badge/PRO-@AlirezaParsi-2378CF?style=for-the-badge&labelColor=14161B&logo=telegram&logoColor=white" alt="PRO: @AlirezaParsi" /></a>
+<a href="mailto:support@copg.my"><img src="https://img.shields.io/badge/邮箱-support@copg.my-2378CF?style=for-the-badge&labelColor=14161B" alt="邮箱: support@copg.my" /></a>
+</p>
 
 英语和波斯语由作者维护，其他语言来自像你一样的用户，欢迎指正。
 
@@ -285,8 +296,8 @@ COPG 是一款面向已 root 安卓设备的 Zygisk 模块。选一个应用，�
 
 <table>
 <tr>
-<td width="50%" align="center" valign="top"><a href="https://ferret.copg.my"><img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/more/ferret.png" alt="Ferret"></a><br>
-<b><a href="https://ferret.copg.my">Ferret</a></b><br>
+<td width="50%" align="center" valign="top"><a href="https://github.com/AlirezaParsi/ferret-releases"><img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/more/ferret.png" alt="Ferret"></a><br>
+<b><a href="https://github.com/AlirezaParsi/ferret-releases">Ferret</a></b><br>
 安卓内存扫描与代码注入工具。修改游戏里的数值，为应用添加功能。</td>
 <td width="50%" align="center" valign="top"><a href="https://github.com/AlirezaParsi/NextBoard"><img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/more/nextboard.png" alt="NextBoard"></a><br>
 <b><a href="https://github.com/AlirezaParsi/NextBoard">NextBoard</a></b><br>
@@ -311,8 +322,8 @@ COPG 是一款面向已 root 安卓设备的 Zygisk 模块。选一个应用，�
 
 <div align="center">
 
-**COPG 让你的手机焕然一新？点个 ⭐，让更多人看到它。**
+**如果 COPG 提升了你的游戏体验，点一颗 ⭐ —— 真的很有帮助！**
 
-作者 **Alireza Parsi** · [copg.my](https://copg.my) · [Telegram](https://t.me/COPG_module) · [support@copg.my](mailto:support@copg.my) · [Apache 2.0](LICENSE)
+作者 **Alireza Parsi** · [copg.my](https://copg.my) · [Apache 2.0](LICENSE)
 
 </div>
