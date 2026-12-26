@@ -68,7 +68,7 @@ Place, time zone, language, carrier, cell tower and a proxy, all for one app. 13
 
 ## For everything Android says no to
 
-<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/free.png" alt="Switches for the whole phone, all of them free" />
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/free.png" alt="Switches for the whole phone" />
 
 These work for the whole phone, and all of them are free.
 
@@ -266,22 +266,20 @@ You do not have to, but you can. They are in `/data/adb/modules/COPG/COPG.json`:
 
 ## Talk to us
 
-News is in the [Telegram channel](https://t.me/COPG_module), help in the [group](https://t.me/TheAOSP). By mail: [support@copg.my](mailto:support@copg.my).
+<table>
+<tr>
+<td width="50%"><a href="https://t.me/COPG_module"><img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/channel.png" alt="News: @COPG_module"></a></td>
+<td width="50%"><a href="https://t.me/COPG_chat"><img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/group.png" alt="Community: @COPG_chat"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://t.me/AlirezaParsi"><img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/pro.png" alt="COPG PRO: @AlirezaParsi"></a></td>
+<td width="50%"><a href="mailto:support@copg.my"><img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/mail.png" alt="Email: support@copg.my"></a></td>
+</tr>
+</table>
+
+<p align="center"><a href="https://t.me/COPG_module">@COPG_module</a> · <a href="https://t.me/COPG_chat">@COPG_chat</a> · <a href="https://t.me/AlirezaParsi">@AlirezaParsi</a> · <a href="mailto:support@copg.my">support@copg.my</a></p>
 
 English and Persian are made here, the other languages come from people like you. Corrections are welcome.
-
-<details>
-<summary><b>Send a coffee</b></summary>
-<br>
-
-| Network | Address |
-| :--- | :--- |
-| USDT, ERC20 or BEP20 | `0xB8eb7Ea033823C9aA4616B0648B89CDbC931BAAd` |
-| GRAM, TON | `UQAOHoREeGeJ0_kzJpSW3m-6Dlb_lzdHpT1a-gA7NkbuCM8N` |
-
-Check the network before you send. Money sent on the wrong one is lost.
-
-</details>
 
 ## Also by me
 
@@ -296,11 +294,25 @@ More keyboard for your Gboard: an endless clipboard, PC keys, 58 fonts, every sy
 </tr>
 </table>
 
-<div align="center">
+<details>
+<summary><b>Send a coffee</b></summary>
 <br>
+
+| Network | Address |
+| :--- | :--- |
+| USDT, ERC20 or BEP20 | `0xB8eb7Ea033823C9aA4616B0648B89CDbC931BAAd` |
+| GRAM, TON | `UQAOHoREeGeJ0_kzJpSW3m-6Dlb_lzdHpT1a-gA7NkbuCM8N` |
+
+Check the network before you send. Money sent on the wrong one is lost.
+
+</details>
+
+<a href="https://copg.my"><img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/end.png" alt="Get COPG, copg.my"></a>
+
+<div align="center">
 
 **COPG gave your phone a new life? Give it a ⭐, that is how others find it.**
 
-Made by **Alireza Parsi** · [copg.my](https://copg.my) · [Apache 2.0](LICENSE)
+Made by **Alireza Parsi** · [copg.my](https://copg.my) · [Telegram](https://t.me/COPG_module) · [support@copg.my](mailto:support@copg.my) · [Apache 2.0](LICENSE)
 
 </div>
