@@ -9,7 +9,7 @@ More FPS in your games, your real IDs for yourself, and a few things Android nev
 
 [![Version](https://img.shields.io/github/v/release/AlirezaParsi/COPG?style=for-the-badge&color=2378CF&labelColor=14161B&label=version)](https://github.com/AlirezaParsi/COPG/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/AlirezaParsi/COPG/total?style=for-the-badge&color=2378CF&labelColor=14161B)](https://github.com/AlirezaParsi/COPG/releases)
-[![Stars](https://img.shields.io/github/stars/AlirezaParsi/COPG?style=for-the-badge&color=2378CF&labelColor=14161B)](https://github.com/AlirezaParsi/COPG/stargazers)
+[![Stars](https://img.shields.io/github/stars/AlirezaParsi/COPG?style=for-the-badge&color=2378CF&labelColor=14161B)](https://github.com/AlirezaParsi/COPG)
 [![Android](https://img.shields.io/badge/Android-9%2B-2378CF?style=for-the-badge&labelColor=14161B)](#install)
 
 **[Download free](https://github.com/AlirezaParsi/COPG/releases/latest)** · **[Get PRO](https://copg.my/pricing)** · **[copg.my](https://copg.my)** · **[Telegram](https://t.me/COPG_module)**
@@ -210,7 +210,7 @@ You need a rooted phone with Android 9 or newer, and Zygisk from one of these: [
 2. In your root app open Modules, install the zip, and reboot.
 3. Open COPG in your root app. With Magisk, open it in the KSU WebUI app.
 
-It is also in [MMRL](https://mmrl.dev/repository/zguectZGR/COPG), the [KernelSU repo](https://github.com/KernelSU-Modules-Repo/COPG) and the [Magisk alt repo](https://github.com/Magisk-Modules-Alt-Repo/COPG). Your root app tells you when there is a new version. What changed is in the [changelog](changelog.md).
+It is also in the [KernelSU module repo](https://modules.kernelsu.org/en/modules/COPG/) and the [MMRL repo](https://github.com/MMRLApp/repo/tree/master/ksu/modules/COPG). Your root app tells you when there is a new version. What changed is in the [changelog](changelog.md).
 
 ## Questions
 

@@ -9,7 +9,7 @@ COPG 是一款面向已 root 安卓设备的 Zygisk 模块。选一个应用，�
 
 [![Version](https://img.shields.io/github/v/release/AlirezaParsi/COPG?style=for-the-badge&color=2378CF&labelColor=14161B&label=version)](https://github.com/AlirezaParsi/COPG/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/AlirezaParsi/COPG/total?style=for-the-badge&color=2378CF&labelColor=14161B)](https://github.com/AlirezaParsi/COPG/releases)
-[![Stars](https://img.shields.io/github/stars/AlirezaParsi/COPG?style=for-the-badge&color=2378CF&labelColor=14161B)](https://github.com/AlirezaParsi/COPG/stargazers)
+[![Stars](https://img.shields.io/github/stars/AlirezaParsi/COPG?style=for-the-badge&color=2378CF&labelColor=14161B)](https://github.com/AlirezaParsi/COPG)
 [![Android](https://img.shields.io/badge/Android-9%2B-2378CF?style=for-the-badge&labelColor=14161B)](#install)
 
 **[免费下载](https://github.com/AlirezaParsi/COPG/releases/latest)** · **[获取 PRO](https://copg.my/pricing)** · **[copg.my](https://copg.my)** · **[Telegram](https://t.me/COPG_module)**
@@ -210,7 +210,7 @@ COPG 是一款面向已 root 安卓设备的 Zygisk 模块。选一个应用，�
 2. 在 root 管理器中打开“模块”，安装该 zip，然后重启。
 3. 在 root 管理器中打开 COPG。使用 Magisk 时，请用 KSU WebUI 应用打开。
 
-也可在 [MMRL](https://mmrl.dev/repository/zguectZGR/COPG)、[KernelSU 仓库](https://github.com/KernelSU-Modules-Repo/COPG)和 [Magisk Alt 仓库](https://github.com/Magisk-Modules-Alt-Repo/COPG)获取。有新版本时 root 管理器会提示你。更新内容见[更新日志](changelog.md)。
+也可在 [KernelSU 模块仓库](https://modules.kernelsu.org/zh-CN/modules/COPG/)和 [MMRL 仓库](https://github.com/MMRLApp/repo/tree/master/ksu/modules/COPG)获取。有新版本时 root 管理器会提示你。更新内容见[更新日志](changelog.md)。
 
 ## 常见问题
 
