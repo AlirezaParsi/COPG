@@ -285,8 +285,16 @@ Check the network before you send. Money sent on the wrong one is lost.
 
 ## Also by me
 
-- **[Ferret](https://ferret.copg.my)**: memory scanner and code injection for Android. Change the numbers in your games, add features to your apps.
-- **[NextBoard](https://github.com/AlirezaParsi/NextBoard)**: computer keys, a longer clipboard and more, inside Gboard.
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://ferret.copg.my"><img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/more/ferret.png" alt="Ferret"></a><br>
+<b><a href="https://ferret.copg.my">Ferret</a></b><br>
+Memory scanner and code injection for Android. Change the numbers in your games, add features to your apps.</td>
+<td width="50%" align="center" valign="top"><a href="https://github.com/AlirezaParsi/NextBoard"><img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/more/nextboard.png" alt="NextBoard"></a><br>
+<b><a href="https://github.com/AlirezaParsi/NextBoard">NextBoard</a></b><br>
+More keyboard for your Gboard: an endless clipboard, PC keys, 58 fonts, every symbol and a scanner. Free and open source.</td>
+</tr>
+</table>
 
 <div align="center">
 <br>

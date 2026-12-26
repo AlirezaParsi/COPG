@@ -285,8 +285,16 @@ COPG 是一款面向已 root 安卓设备的 Zygisk 模块。选一个应用，�
 
 ## 作者的其他作品
 
-- **[Ferret](https://ferret.copg.my)**：安卓内存扫描与代码注入工具。修改游戏里的数值，为应用添加功能。
-- **[NextBoard](https://github.com/AlirezaParsi/NextBoard)**：在 Gboard 里加入电脑按键、更长的剪贴板等功能。
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://ferret.copg.my"><img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/more/ferret.png" alt="Ferret"></a><br>
+<b><a href="https://ferret.copg.my">Ferret</a></b><br>
+安卓内存扫描与代码注入工具。修改游戏里的数值，为应用添加功能。</td>
+<td width="50%" align="center" valign="top"><a href="https://github.com/AlirezaParsi/NextBoard"><img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/more/nextboard.png" alt="NextBoard"></a><br>
+<b><a href="https://github.com/AlirezaParsi/NextBoard">NextBoard</a></b><br>
+让 Gboard 更强大：无限剪贴板、电脑按键、58 种字体、全部符号和扫码。免费开源。</td>
+</tr>
+</table>
 
 <div align="center">
 <br>
