@@ -4,7 +4,7 @@ name: COPG
 summary: "Advanced Android customization & spoofing — per-app device, CPU, GPU, Build, SIM, DRM and ID control with a WebUI."
 description: README.md
 license: Apache-2.0
-homepage: https://vendors.copg.my
+homepage: https://copg.my
 support: https://t.me/TheAOSP
 icon: webroot/icon.png
 tags:

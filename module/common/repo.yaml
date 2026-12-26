@@ -1,4 +1,4 @@
-homepage: https://vendors.copg.my
+homepage: https://copg.my
 support: https://t.me/TheAOSP
 categories:
   - Gaming
@@ -10,10 +10,14 @@ license: "Apache-2.0 license"
 cover: https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/JSON/module/banner.png
 icon: https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/JSON/webroot/icon.png
 screenshots:
-  - https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/screenshots/Screenshot_20260614-121040_KsuWebUI.png
-  - https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/screenshots/Screenshot_20260614-121848_WebUI%20X.png
-  - https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/screenshots/Screenshot_20260614-121127_KsuWebUI.png
-  - https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/screenshots/Screenshot_20260614-121204_KsuWebUI.png
+  - https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/screenshots/show/hero.png
+  - https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/screenshots/show/games.png
+  - https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/screenshots/show/editor.png
+  - https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/screenshots/show/ids.png
+  - https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/screenshots/show/places.png
+  - https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/screenshots/show/free.png
+  - https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/screenshots/show/proof.png
+  - https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/screenshots/show/looks.png
 readme: https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/JSON/README.md
 donate: https://t.me/COPG_module/72
 note:

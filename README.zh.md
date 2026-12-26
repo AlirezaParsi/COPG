@@ -1,397 +1,298 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/JSON/module/banner.png" width="560" alt="COPG banner" />
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/refs/heads/JSON/module/banner.png" width="640" alt="COPG, Advanced Android Customization and Spoofing" />
 
-# 🎮 COPG — 安卓高级定制与伪装
+### 一部手机，任你变身。
 
-**一个强大的平台，支持设备与应用伪装、系统级控制以及高级 ROM 功能。**
+COPG 是一款面向已 root 安卓设备的 Zygisk 模块。选一个应用，选一台设备，应用看到的就是那台手机。<br>
+游戏帧率更高，真实 ID 留给自己，还能做到安卓一直不让你做的事。
 
-<br>
+[![Version](https://img.shields.io/github/v/release/AlirezaParsi/COPG?style=for-the-badge&color=2378CF&labelColor=14161B&label=version)](https://github.com/AlirezaParsi/COPG/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/AlirezaParsi/COPG/total?style=for-the-badge&color=2378CF&labelColor=14161B)](https://github.com/AlirezaParsi/COPG/releases)
+[![Stars](https://img.shields.io/github/stars/AlirezaParsi/COPG?style=for-the-badge&color=2378CF&labelColor=14161B)](https://github.com/AlirezaParsi/COPG/stargazers)
+[![Android](https://img.shields.io/badge/Android-9%2B-2378CF?style=for-the-badge&labelColor=14161B)](#install)
 
-[![Version](https://img.shields.io/github/v/release/AlirezaParsi/COPG?style=for-the-badge&color=818cf8&label=version)](https://github.com/AlirezaParsi/COPG/releases)
-[![Zygisk](https://img.shields.io/badge/Zygisk-Compatible-34d399?style=for-the-badge)](https://github.com/topjohnwu/Magisk)
-[![Android](https://img.shields.io/badge/Android-9.0%2B-3ddc84?style=for-the-badge&logo=android&logoColor=white)](https://www.android.com/)
-[![Downloads](https://img.shields.io/github/downloads/AlirezaParsi/COPG/total?style=for-the-badge&color=f59e0b)](https://github.com/AlirezaParsi/COPG/releases)
-[![License](https://img.shields.io/github/license/AlirezaParsi/COPG?style=for-the-badge&color=a78bfa)](LICENSE)
+**[免费下载](https://github.com/AlirezaParsi/COPG/releases/latest)** · **[获取 PRO](https://copg.my/pricing)** · **[copg.my](https://copg.my)** · **[Telegram](https://t.me/COPG_module)**
 
-<a href="#-安装"><img src="https://img.shields.io/badge/⬇_安装-818cf8?style=for-the-badge" alt="安装" /></a>
-<a href="#-webui"><img src="https://img.shields.io/badge/🖥_WebUI-1f2937?style=for-the-badge" alt="WebUI" /></a>
-<a href="#-常见问题"><img src="https://img.shields.io/badge/❓_常见问题-1f2937?style=for-the-badge" alt="常见问题" /></a>
-<a href="https://t.me/COPG_module"><img src="https://img.shields.io/badge/💬_Telegram-2CA5E0?style=for-the-badge" alt="Telegram" /></a>
-<a href="https://vendors.copg.my"><img src="https://img.shields.io/badge/🌐_官网-6d28d9?style=for-the-badge" alt="COPG 官网" /></a>
-<a href="#-支持-copg"><img src="https://img.shields.io/badge/赞助-f59e0b?style=for-the-badge&logo=bitcoin&logoColor=white" alt="赞助" /></a>
-
-**🌐 官方网站 —— 免费下载 COPG 并购买 COPG PRO：[vendors.copg.my](https://vendors.copg.my)**
-
-🌐 语言 / Languages：[English](README.md) · **简体中文**
+[English](README.md) · 简体中文
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/hero.png" alt="COPG's home page and its library of ready phones" />
 
-## ✨ 为什么选择 COPG？
+下载量已超过 127,000 次。支持 KernelSU、Magisk 和 APatch，所有设置都在手机上完成，给应用换一台设备无需重启。
 
-COPG 是一个 **Zygisk 模块**，能让绝大多数游戏和应用误以为它们运行在另一台配置全开的旗舰设备上，
-从而解锁那些原本只对特定硬件开放的高帧率模式、HD 画质和高级档位。它还搭配了一个 **CPU 伪装器**、
-一个用户态的 **舒适化调节控制器**，以及一个精美的设备端 **WebUI** 来统一管理一切 —— 全部 **无需重启**。
+## 为你的游戏
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/games.png" alt="The library with games that are set up already" />
 
-#### 🎯 设备伪装
-按应用配置的设备档案（品牌、型号、指纹、SDK、**基带**、**按应用序列号** 以及 12 个额外的 Build 字段），
-让每款游戏都看到它想奖励的那台旗舰机。
+你的屏幕支持 120 Hz，芯片也跑得动，游戏却只给你 60，因为你的手机不在它的名单里。COPG 把它加进去。
 
-#### 👥 按用户伪装 *(新)*
-让 **同一个应用在不同 Android 用户下看到不同的设备** —— 双开 / 应用分身（HyperOS、One UI）、
-工作资料、第二用户。主副本读到一台手机，分身读到另一台；每个分身甚至会得到各自派生的
-Android ID / 序列号 / 广告 ID / IMEI。应用选择器的 **"Apps for"** 抽屉会自动找出你的分身。
+70 多款游戏和应用已预先配置好。安装，重启一次，开玩。
 
-#### ⚙️ CPU 伪装
-把 CPU 伪装成旗舰级芯片，适用于那些依据芯片组来开放功能的应用。
-
-#### 🎨 GPU 伪装 *(PRO · 需手动开启)*
-按应用伪装 **GPU** —— OpenGL 渲染器/厂商 与 Vulkan 设备名 —— 适用于依据显卡开放画质的游戏。
-**GPU 伪装是 PRO 功能**（需授权解锁）。它可被检测，因此被放在明确的 *风险自负* 开关后面 ——
-**切勿对反作弊游戏启用。**
-
-#### 🖥️ 刷新率伪装 *(免费)*
-让应用读到 **自定义的屏幕刷新率**（如 120 / 144 / 165 Hz）—— 当前刷新率 **以及** 完整的受支持模式列表 ——
-适用于会显示或依据屏幕 Hz 来开放功能的设备信息类应用和游戏。
-可被检测，位于 *风险自负* 开关后面 —— 切勿用于反作弊游戏。
-
-#### 📡 IMEI 与设备 ID *(PRO)*
-伪造 **IMEI / 设备 ID** —— 可 **按应用**，也可用新的 **全局 IMEI** 做到 **全设备生效**
-（设置、`*#06#` 和每个应用都会读到它，**无需风险开关**）。
-
-#### 🔒 DRM / Widevine *(PRO)*
-上报更高的 **Widevine 安全等级**（L1 / L2 / L3），并伪装 DRM 的 **设备 ID 与 系统 ID**，
-适用于依此开放或显示的应用。
-
-#### 🌍 时区与语言 *(免费)*
-为每个应用设置各自的 **时区** 和各自的 **语言 / 地区**（BCP‑47）—— 应用会读取甚至 **渲染** 为伪装的区域设置。
-以隐蔽、系统侧的方式生效，因此不会有任何东西加载进应用。
-
-#### ⏱️ 伪造运行时长 *(PRO)*
-让应用以为设备已经运行了 **好几天** —— 同时改写 Java 与原生的运行时长读取，
-适用于对刚重置过的设备存疑的反欺诈 / 拉新流程。
-
-#### 🌐 WebView User‑Agent *(PRO)*
-给任何基于 WebView 的应用设置各自的 **浏览器 User‑Agent**（来自可复用的命名档案）——
-适用于依据浏览器身份来开放内容、排版或定价的网站和应用内页面。
-
-#### 📸 截图与存储解锁 *(免费)*
-**全设备禁用 FLAG_SECURE**，即可对那些屏蔽截图的应用（银行、聊天、钱包）进行截图 / 录屏 ——
-在系统层完成，应用无法察觉 · **解除存储限制** 重新允许在系统文件选择器中选取
-Android/data、obb、SD 卡根目录和 Download。两者均可无需重启即时切换。
-
-#### 🎟️ Play 来源与 PairIP 绕过 *(PRO)*
-让应用看起来是 **通过 Play 安装的**（安装来源 → Google Play），并 **拦截 Google 的 PairIP 授权校验**，
-使付费 / 锁定的应用能正常打开。两者都是 **隐蔽** 的。
-
-</td>
-<td width="50%" valign="top">
-
-#### 🧬 属性伪装与 Android ID
-隐蔽的属性伪装（指纹、Build 属性等）*(PRO)* 以及按应用的
-**Android ID** *(PRO)* —— 两者都是隐蔽的。（CPU 伪装、设备档案、Build/序列号字段和 屏蔽 CPU 仍为免费。）
-
-#### 📶 SIM / 运营商伪装 *(PRO)*
-让应用读到不同的 **网络运营商** —— 名称、运营商代码（MCC/MNC）与国家 —— 可按应用设置，
-甚至可 **为每张 SIM 卡槽设置不同运营商**。**安全** 模式完全隐蔽（反作弊安全）；
-**激进** 模式还覆盖较新的订阅 API，但可被检测（需手动开启，切勿用于反作弊游戏）。
-
-#### 🆔 按应用广告 ID *(PRO)*
-给每个应用各自的 **Google 广告 ID（GAID）** —— 可按应用自动生成，也可固定一个精确的 UUID ——
-适用于广告 / 奖励 / 拉新 / 多账号类应用，让每次安装都看起来像一台不同的设备。
-
-#### 🧩 按应用 App Set ID *(PRO)*
-给每个应用各自的 **Google App Set ID** —— 这是广告 / 分析 SDK 通过 Play 服务读取的可重置指纹信号 ——
-可按应用自动生成，也可固定精确 UUID，让每个应用看起来都是独立设备。
-可被检测，位于 *风险自负* 开关后面 —— **切勿用于反作弊游戏。**
-
-#### 🆔 按应用 GSF ID *(PRO)*
-给每个应用各自的 **Google 服务框架（GSF）ID** —— 一个 64 位的 check-in 设备锚点，独立于 Android ID ——
-可按应用自动生成，也可固定一个值。
-可被检测，位于 *风险自负* 开关后面 —— **切勿用于反作弊游戏。**
-
-#### 🆔 按应用 OAID *(PRO)*
-给每个应用各自的 **OAID**（MSA 的匿名设备标识符，中国生态的广告 / 追踪 ID）——
-从 Huawei / Xiaomi / vivo / OPPO / ASUS / Lenovo 的标识符 provider 读取；可按应用自动生成，也可固定一个 UUID。
-可被检测，位于 *风险自负* 开关后面 —— **切勿用于反作弊游戏。**
-
-#### 🔗 Wi‑Fi / 蓝牙 MAC *(PRO)*
-给每个应用各自伪造的 **Wi‑Fi 与蓝牙 MAC 地址** —— 可按应用稳定派生、每次启动刷新，或固定为精确地址。
-可被检测，位于 *风险自负* 开关后面 —— **切勿用于反作弊游戏或银行类应用。**
-
-#### 🔑 Boot ID *(PRO)*
-给每个应用各自伪造的 `/proc` **boot_id** —— 本应每次开机唯一的值不再把你的多个账号关联到同一台设备。
-可被检测，位于 *风险自负* 开关后面 —— **切勿用于反作弊游戏。**
-
-#### 🎲 每次启动随机化 ID *(PRO)*
-每次冷启动时重新生成所有派生 ID（Android ID、序列号、广告 ID、App Set ID、GSF ID、OAID、IMEI、boot ID、MAC）——
-搭配随机设备档案即可在每次启动获得全新身份。
-
-#### 🌐 按应用代理 *(PRO)*
-让单个应用通过你自己的 **SOCKS5 / HTTP / SOCKS4** 代理，使其流量从该 IP 与国家出口 ——
-应用看不到 VPN，防封安全。
-可保存多个代理并按应用分配；搭配匹配的 SIM/地区，让设备、SIM 与 IP 三者一致。
-
-#### 📍 GPS 定位伪装 *(PRO)*
-把应用放到 **地图上任意位置** —— 从内置列表选择国家/城市（135 个地点），或直接填入你自己的经纬度。
-覆盖常规定位 API **以及** Google 的 Fused/GMS 提供器；仅改动经纬度（精度/海拔保持真实）。
-可被检测，位于 *风险自负* 开关后面 —— 切勿用于反作弊游戏。
-
-#### 🧭 传感器伪装 *(PRO · 新)*
-给每个应用各自的 **传感器指纹**。反欺诈 SDK 会把设备的传感器列表（加速度计、陀螺仪、磁力计……）
-哈希成一个稳定 ID —— 如果 Build 说是一台手机、而传感器却是另一台，这种不一致就是破绽。COPG 为每个
-传感器的 **名称和厂商** 都改写为按应用稳定但唯一的值。可被检测，位于 *风险自负* 开关后面 —— 切勿用于反作弊游戏。
-
-#### 🖼️ WebView 画布伪装 *(PRO · 新)*
-破解 WebView 应用中的 **画布指纹（canvas fingerprint）**。网站会对隐藏的 `<canvas>` 取哈希来识别你；
-COPG 加入微小、按应用、*稳定* 的噪声，使每个 WebView 应用读到不同但一致的画布指纹，包括 iframe 内部。
-（WebGL 已由 GPU 伪装覆盖。）可被检测，风险自负。
-
-#### 🧠 Tensor 功能解锁 *(PRO · 新)*
-让选定的应用看到 Google Pixel 的 **Tensor** 系统功能 —— 从而让 Google 应用开放其依赖 Tensor 的
-**AI / 专属功能**。隐蔽
-（位于「系统服务伪装」总开关下 —— 开启后需重启）。
-
-#### 🛡️ 隐私隐藏
-**隐藏 VPN** —— pairip 安全 *(免费)* ·
-**隐藏模拟定位** *(PRO)* · **隐藏开发者选项 + USB 调试**（免费）—— 通过银行与隐私敏感应用的检测。
-
-#### 🎛️ 按应用舒适化调节
-自动 **勿扰模式**、**禁用自动亮度**、**保持屏幕常亮**、**停止日志** 以及按应用的 **屏幕 DPI** ——
-仅在被标记的游戏处于活跃状态时生效，之后自动还原。
-
-</td>
-</tr>
-</table>
-
-> 🔁 **无需重启即可添加或移除设备、游戏与应用。** ✨ 完全可定制。 🌍 支持 10 种语言的 WebUI，
-> 带浅色 / 深色 / AMOLED 主题。
-
----
-
-## 🚀 释放你的游戏性能
-
-<div align="center">
-
-| 游戏 | 解锁 |
-|------|--------|
-| **使命召唤手游 (CODM)** | 120 FPS (BR / MP) |
-| **PUBG Mobile / BGMI** | 120 FPS · 触觉反馈 |
-| **三角洲行动 (Delta Force)** | 120 FPS · HD 画质 |
-| **Free Fire / Free Fire MAX** | 144 FPS |
-| **无尽对决 (Mobile Legends: Bang Bang)** | 144 FPS |
-| **堡垒之夜 (Fortnite)** | 120 FPS |
-| **狂野飙车 9 (Asphalt 9)** | 120 FPS |
+| 游戏 | 解锁内容 |
+| :--- | :--- |
+| **Call of Duty: Mobile** | 120 FPS（多人 / 大逃杀） |
+| **PUBG Mobile, BGMI** | 120 FPS、触感反馈 |
+| **Mobile Legends: Bang Bang** | 144 FPS |
+| **Free Fire, Free Fire MAX** | 144 FPS |
+| **Delta Force** | 120 FPS、高清画质 |
+| **Fortnite** | 120 FPS |
+| **Asphalt 9** | 120 FPS |
+| **Arena Breakout** | 90 / 120 FPS |
+| **Honor of Kings** | 高帧率模式 |
 | **Farlight 84** | 最高画质 |
-| **暗区突围 (Arena Breakout)** | 90 / 120 FPS |
-| **王者荣耀 (Honor of Kings)** | 高帧率模式 |
-| _…以及 69+ 款更多_ | 解锁高级档位 |
+| **TikTok** | 1080p 直播 |
 
-</div>
+帧率最终仍取决于你的手机。COPG 打开选项，硬件负责输出。
 
-#### 📱 应用增强
-- **TikTok** —— 以完整 1080p 播放
+游戏时，COPG 还能自动开启勿扰、保持亮屏、关闭自动亮度并调整屏幕 DPI。退出游戏，一切恢复原样。
 
----
+## 为你的应用
 
-## 🖼️ 截图
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/editor.png" alt="Setting the device, processor and graphics chip for one app" />
+
+从机型库里选一台：红魔、ROG、Galaxy、Pixel、小米、一加等等。也可以自己创建、用代码分享，或让 COPG 每次启动都生成一台新的。从处理器到浏览器标识，想改多细都行。
+
+一个应用配置好了？存成模板，一键套用到其他应用。应用分身和工作资料也能拥有各自的手机。
+
+## 为你的隐私
+
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/ids.png" alt="Three apps on one phone, each sees another device and other IDs" />
+
+清除数据并不会让应用忘记你。手机的许多 ID 不会变，而应用会读取它们。有了 COPG，每个应用都有自己的一套：Android ID、广告 ID、序列号、IMEI、Wi-Fi 和蓝牙地址等等。可以固定不变，也可以每次启动都换新。这部分属于 PRO。
+
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/places.png" alt="One app gets a location in Paris, with the time zone and language that fit" />
+
+位置、时区、语言、运营商、基站和代理，都可以只对一个应用生效。内置 135 个地点，也可以输入自己的坐标，手机其他部分不受影响。时区和语言免费，其余属于 PRO。
+
+## 安卓说不行的，这里都行
+
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/free.png" alt="Switches for the whole phone, all of them free" />
+
+以下功能对整部手机生效，全部免费。
+
+- **两个应用同时使用麦克风。** 一边用游戏语音，一边录屏录下自己的声音。据我们所知，没有其他模块能做到。
+- **随处截图**，包括禁止截图的应用。
+- **录制内部声音**，包括 Discord、Spotify、AI 语音等禁止录制的应用。不包括普通电话。
+- **想装就装。** 用旧版本覆盖新版本，或安装他人签名的应用。这会去掉一道真正的安全保护，请只安装你信任的 APK。
+- **看清你在装什么。** 安装窗口会显示包名、新旧版本、签名以及由谁发起。
+- **选择任意文件夹**，文件选择器里也能选 Android/data、obb 和 Download。
+- **保留悬浮窗**，即使应用会隐藏或拒绝它们。
+
+## 效果看得见
+
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/proof.png" alt="Hook Status shows what each app was told" />
+
+打开 Hook Status，就能看到应用实际得到了什么、是哪个应用、在什么时候。不用猜。
+
+<img src="https://raw.githubusercontent.com/AlirezaParsi/COPG/screenshots/show/looks.png" alt="The control panel in five looks" />
+
+而且很好看。两种风格，浅色、深色和纯黑，自选强调色，11 种语言，一键备份。
+
+## 免费版与 PRO
+
+**免费版不是试用版。** 没有期限，没有广告，已满足大多数人的需要。**PRO 留给想掌控每一个数值的人。**
+
+| | 免费 | PRO |
+| :--- | :---: | :---: |
+| 每个应用的设备、机型库、随机机型 | ✓ | ✓ |
+| 处理器、刷新率、时区、语言 | ✓ | ✓ |
+| 麦克风、截图、内部声音、安装选项 | ✓ | ✓ |
+| 每个应用的勿扰、亮度、亮屏和 DPI | ✓ | ✓ |
+| 隐藏 VPN 和开发者选项 | ✓ | ✓ |
+| GPU 和传感器 | | ✓ |
+| 每个应用独立 ID，或每次启动换新 | | ✓ |
+| IMEI、SIM 与运营商、基站 | | ✓ |
+| 位置，以及每个应用的代理 | | ✓ |
+| DRM 等级、Google 账号、浏览器标识 | | ✓ |
+| 今后新增的 PRO 功能 | | ✓ |
 
 <div align="center">
-<table>
-  <tr>
-    <td align="center" width="25%">
-      <img src="https://github.com/AlirezaParsi/COPG/blob/screenshots/Screenshot_20260703-114658_WebUI%20X.png?raw=true" alt="Dashboard" />
-      <br><sub><b>仪表盘</b> · 系统信息</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://github.com/AlirezaParsi/COPG/blob/screenshots/Screenshot_20260712-032329_WebUI%20X.png?raw=true" alt="Library packages" />
-      <br><sub><b>库</b> · 应用包</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://github.com/AlirezaParsi/COPG/blob/screenshots/Screenshot_20260711-113747_WebUI%20X.png?raw=true" alt="Per-app spoof toggles" />
-      <br><sub><b>按应用</b> · 伪装开关</sub>
-    </td>
-    <td align="center" width="25%">
-      <img src="https://github.com/AlirezaParsi/COPG/blob/screenshots/Screenshot_20260702-162602_WebUI%20X.png?raw=true" alt="GPU profile editor" />
-      <br><sub><b>GPU</b> · 档案编辑器</sub>
-    </td>
-  </tr>
-</table>
+
+**$5** 6 个月 · **$10** 1 年 · **$40** 永久
+
+一次付款，不会自动续费。一份许可证对应一部手机，恢复出厂或更换 ROM 后仍可继续使用。
+
+### [获取 COPG PRO](https://copg.my/pricing)
+
 </div>
 
----
+## 全部功能
 
-## 📦 安装
-
-### 环境要求
-
-- 一台 **已 root** 的 Android 设备（**9.0+**）
-- 一种 root 方案 **+ 一个 Zygisk 实现**：
-
-| Root | 最低版本 | Zygisk |
-|------|:------:|--------|
-| ![Magisk](https://img.shields.io/badge/Magisk-v24%2B-00B39B?style=flat&logo=android&logoColor=white) | 24 | [Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext) · [ReZygisk](https://github.com/PerformanC/ReZygisk) · [NeoZygisk](https://github.com/JingMatrix/NeoZygisk) |
-| ![KernelSU](https://img.shields.io/badge/KernelSU-0.6.6%2B-7D4698?style=flat) | 0.6.6 | [Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext) · [ReZygisk](https://github.com/PerformanC/ReZygisk) · [NeoZygisk](https://github.com/JingMatrix/NeoZygisk) |
-| ![APatch](https://img.shields.io/badge/APatch-0.10%2B-4285F4?style=flat) | 0.10 | [Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext) · [ReZygisk](https://github.com/PerformanC/ReZygisk) · [NeoZygisk](https://github.com/JingMatrix/NeoZygisk) |
-
-> [!IMPORTANT]
-> **不支持** 标准 / 内置的 **Magisk Zygisk**（不安全）。请使用上面任意一个 Zygisk 实现。
-
-### 获取模块
-
-[![MMRL](https://mmrl.dev/assets/badge.svg)](https://mmrl.dev/repository/zguectZGR/COPG)
-[![Magisk Alt Repo](https://img.shields.io/badge/Magisk_Alt_Repo-COPG-00B39B?style=for-the-badge&logo=magisk&logoColor=white)](https://github.com/Magisk-Modules-Alt-Repo/COPG)
-[![KernelSU Repo](https://img.shields.io/badge/KernelSU_Repo-COPG-7D4698?style=for-the-badge)](https://github.com/KernelSU-Modules-Repo/COPG)
-
-从 **[MMRL](https://mmrl.dev/repository/zguectZGR/COPG)** 安装（自动更新）、从
-**[Magisk Alt Repo](https://github.com/Magisk-Modules-Alt-Repo/COPG)** 或
-**[KernelSU 模块仓库](https://github.com/KernelSU-Modules-Repo/COPG)** 安装，
-或从 **[Releases](https://github.com/AlirezaParsi/COPG/releases)** 获取最新的 `COPG.zip`。
-
-### 步骤
-
-1. 从 [Releases](https://github.com/AlirezaParsi/COPG/releases) 下载最新的 **`COPG.zip`**。
-2. 通过你的 root 管理器安装 → **模块 → 从存储安装 → 选择 ZIP**。
-3. **重启。**
-4. 确认它出现在 root 管理器中（找 **✨ COPG spoof ✨**）。
-5. 打开模块的 **WebUI** 来管理设备、游戏和调节项。
-
----
-
-## 🖥️ WebUI
-
-内置于模块中的、无需重启的设备端控制面板。在 **KernelSU** 和 **APatch** 上可直接从管理器打开。
-在 **Magisk** 上，请安装 **KSU WebUI** 应用并从那里打开 COPG。
-
-- 📋 **库** —— 添加与管理 **设备档案** 和 **按应用伪装列表**，支持搜索、排序与筛选
-- ➕ **添加应用** —— 选择任意已安装应用，选定设备档案，切换 **CPU / GPU / SIM /
-  属性 / Android ID / 广告 ID (GAID) / App Set ID / DRM / IMEI / Wi‑Fi MAC / 蓝牙 MAC /
-  Boot ID / 传感器 / 画布 / Tensor / GPS / 代理 / 时区 / 语言 / WebView User‑Agent /
-  伪造运行时长 / 模拟定位隐藏 / 隐藏 VPN / 隐藏开发者选项 / 随机化 ID** 以及
-  **勿扰 / 自动亮度 / 屏幕常亮 / 屏幕 DPI** 调节
-- 📊 **仪表盘** —— 实时系统信息：Android、ABI、Zygisk 变体、root 与内核
-- ✅ **钩子状态** —— 全设备面板（设置），显示 COPG 最近实际应用的伪装值（型号、CPU、Android ID、
-  传感器、运营商……）以及对应的应用和时间
-- 🆔 **广告 ID** —— 查看、随机化、设置自定义值或恢复真实 ID（设置 · 免费）
-- 📡 **全局钩子** —— 全设备的 **全局 IMEI**（设置）：让每个应用、`*#06#` 和拨号盘都读到同一个伪造 IMEI
-- 💾 **备份 / 恢复** 与 **从 GitHub 同步**
-- 🎨 **浅色 / 深色 / AMOLED** 主题 · 🌍 **10 种语言**（EN、FA、AR、DE、ES、PT‑BR、ID、TH、TR、ZH）
+⚠️ 表示严格的应用可能会察觉，开启前 COPG 会提醒你。请勿在带有反作弊的游戏中使用这些功能。
 
 <details>
-<summary><b>⚙️ 进阶 —— 手动编辑档案</b></summary>
-
+<summary><b>设备与硬件</b></summary>
 <br>
 
-推荐使用 WebUI 来管理档案，但你也可以直接编辑
-`/data/adb/modules/COPG/COPG.json`：
+- **设备** `FREE` 品牌、型号、指纹、安卓版本、基带、序列号、手机名称等
+- **应用分身与工作资料** 各自拥有一台手机
+- **处理器** `FREE` 应用看到的芯片
+- **GPU** `PRO` Stealth 模式只改名称，封号风险较低（高通 Adreno）；Full 模式 ⚠️ 连其他信息一起改
+- **深度 CPU 和 GPU** `PRO` ⚠️ 用于仍能识别真实芯片的应用
+- **刷新率** `FREE` ⚠️ 120、144、165 Hz 以及完整的模式列表
+- **传感器** `PRO` ⚠️ 与设备相符的传感器列表
+
+</details>
+
+<details>
+<summary><b>各类 ID</b></summary>
+<br>
+
+- **Android ID 与系统属性** `PRO`
+- **IMEI** `PRO` 单个应用 ⚠️，或整部手机统一
+- **Wi-Fi 与蓝牙地址** `PRO` ⚠️ 固定、每次启动换新或自定义。整部手机的设置在 Device 页面
+- **广告 ID** 单个应用 `PRO`，整部手机 `FREE`
+- **App Set ID、GSF ID、OAID、boot ID** `PRO` ⚠️
+- **文件日期** `PRO` ⚠️ 用于靠它识别手机的应用
+- **壁纸 ID** `PRO`
+- **DRM** `PRO` Widevine 等级与设备 ID
+- **Google 账号** `PRO` 对应用隐藏你的账号，或显示另一个地址
+- **每次启动换新 ID** `PRO`
+
+</details>
+
+<details>
+<summary><b>网络与位置</b></summary>
+<br>
+
+- **SIM 与运营商** `PRO` 每个卡槽的名称、运营商和国家。Aggressive 模式 ⚠️
+- **基站** `PRO` ⚠️
+- **位置** `PRO` ⚠️ 135 个地点或自定义坐标，地图服务同样有效
+- **单应用代理** `PRO` SOCKS5、HTTP 或 SOCKS4
+- **时区与语言** `FREE`
+
+</details>
+
+<details>
+<summary><b>应用与隐私</b></summary>
+<br>
+
+- **隐藏 VPN** `FREE`
+- **隐藏开发者选项与 USB 调试** `FREE`
+- **隐藏模拟位置** `PRO`
+- **Play 来源** `PRO` 应用认为自己安装自 Google Play
+- **Pixel 功能** `PRO` 所选应用能看到 Tensor Pixel 的功能
+- **浏览器标识与 canvas** `PRO` 用于应用内网页，canvas 为 ⚠️
+- **开机时长** `PRO` ⚠️ 应用看到的是一部已开机多日的手机
+
+</details>
+
+<details>
+<summary><b>整部手机</b></summary>
+<br>
+
+- **两个应用同时使用麦克风** `FREE`
+- **录制内部声音** `FREE`
+- **随处截图，文件选择器可选任意文件夹** `FREE`
+- **保留悬浮窗** `FREE`
+- **安装补丁、安装详情** `FREE`
+- **勿扰、自动亮度、亮屏、日志、DPI** `FREE` 按应用设置
+- **模板、备份与同步** `FREE`
+
+</details>
+
+## 安装
+
+需要一部已 root、运行 Android 9 或更高版本的手机，以及以下任意一种 Zygisk： [Zygisk Next](https://github.com/Dr-TSNG/ZygiskNext), [ReZygisk](https://github.com/PerformanC/ReZygisk) 或 [NeoZygisk](https://github.com/JingMatrix/NeoZygisk)。
+
+| Root 方案 | 最低版本 |
+| :--- | :--- |
+| KernelSU | 0.6.6 |
+| Magisk | 24 |
+| APatch | 0.10 |
+
+> [!IMPORTANT]
+> 不支持 Magisk 内置的 Zygisk，请使用上面三种之一。
+
+1. 从[最新版本](https://github.com/AlirezaParsi/COPG/releases/latest)下载 `COPG.zip`。
+2. 在 root 管理器中打开“模块”，安装该 zip，然后重启。
+3. 在 root 管理器中打开 COPG。使用 Magisk 时，请用 KSU WebUI 应用打开。
+
+也可在 [MMRL](https://mmrl.dev/repository/zguectZGR/COPG)、[KernelSU 仓库](https://github.com/KernelSU-Modules-Repo/COPG)和 [Magisk Alt 仓库](https://github.com/Magisk-Modules-Alt-Repo/COPG)获取。有新版本时 root 管理器会提示你。更新内容见[更新日志](changelog.md)。
+
+## 常见问题
+
+<details>
+<summary><b>会被封号吗？</b></summary>
+<br>
+改变游戏看到的信息总会有一定风险。COPG 会标出可能被察觉的选项并提前提醒。它不是用来对抗反作弊的，请先用不重要的账号尝试。
+</details>
+
+<details>
+<summary><b>会让手机变慢吗？</b></summary>
+<br>
+你感觉不到。大部分工作在应用启动时完成，没有选中的应用不受影响。
+</details>
+
+<details>
+<summary><b>会改动我真实的手机吗？</b></summary>
+<br>
+不会。选中的应用看到的是另一组数值，手机本身保持不变。移除模块并重启后，所有应用看到的又是你真实的手机。
+</details>
+
+<details>
+<summary><b>如何获取 PRO？</b></summary>
+<br>
+在 <a href="https://copg.my/pricing">copg.my</a> 选择方案。在 COPG 中依次打开 Settings、License、Get License，并把显示的代码发给我们，你会收到这部手机专用的许可证。恢复出厂或更换 ROM？发来新的代码，剩余时间照样保留。
+</details>
+
+<details>
+<summary><b>COPG 是什么意思？</b></summary>
+<br>
+<b>CO</b> 代表使命召唤（Call of Duty），<b>PG</b> 代表 PUBG，最初就是为这两款游戏而做。后来功能越来越多，名字保留了下来。
+</details>
+
+<details>
+<summary><b>可以手动编辑配置吗？</b></summary>
+<br>
+
+不必，但可以。配置在 `/data/adb/modules/COPG/COPG.json`：
 
 ```json
 {
   "PACKAGES_REDMAGIC_9_PRO": [
-    "com.mobilelegends.mi",
-    "com.supercell.brawlstars:with_cpu"
+    "com.supercell.brawlstars:blocked"
   ],
   "PACKAGES_REDMAGIC_9_PRO_DEVICE": {
-    "BRAND": "ZTE",
-    "MODEL": "NX769J",
-    "FINGERPRINT": "ZTE/NX769J/..."
+    "BRAND": "nubia",
+    "MODEL": "NX769J"
   }
 }
 ```
 
-应用 **标签** 是冒号后缀 —— 例如 `:cpu=<model>`（CPU 伪装 + 选芯片）、
-`:gpu=<model>`（GPU 伪装 + 选 GPU）、`:cow`（属性伪装）、`:aid`（Android ID）、
-`:serial`（按应用序列号）、`:gaid`（广告 ID）、`:appset`（App Set ID）、`:gsf`（GSF ID）、`:oaid`（OAID）、`:drm`（Widevine）、
-`:imei`（IMEI）、`:sim=<carrier>` / `:simx=<carrier>`（SIM · 安全 / 激进）、`:tz=<zone>`（时区）、
-`:lang=<bcp47>`（语言 / 地区）、`:ua=<profile>`（WebView User‑Agent）、`:uptime=<sec>`（伪造运行时长）、
-`:sensor`（传感器伪装）、`:webfp`（WebView 画布伪装）、`:tensorfeat`（Pixel Tensor 功能）、
-`:gps=<lat>,<lng>`（GPS 定位）、`:proxy`（按应用代理）、
-`:mac` / `:btmac`（Wi‑Fi / 蓝牙 MAC）、`:bootid`（boot ID）、`:randid`（每次启动随机化 ID）、
-`:mock`（模拟定位隐藏）、`:vpn` / `:vpnn`（VPN 隐藏 · 应用内 / + 原生）、`:hidedev`（隐藏开发者选项）、
-`:blocked`（强制真实 CPU）、`:dnd` / `:dab` / `:kso` / `:nolog` / `:dpi=<n>`（舒适化调节）。
-
 </details>
 
----
+## 联系我们
 
-## ❓ 常见问题
+新消息在 [Telegram 频道](https://t.me/COPG_module)，求助请到[群组](https://t.me/TheAOSP)。邮箱：[support@copg.my](mailto:support@copg.my)。
+
+英语和波斯语由作者维护，其他语言来自像你一样的用户，欢迎指正。
 
 <details>
-<summary><b>🤔 COPG 是什么的缩写？</b></summary>
+<summary><b>请作者喝杯咖啡</b></summary>
 <br>
-最初是 <b>CO</b>（Call of Duty）+ <b>PG</b>（PUBG）—— 也就是它最早为之打造的两款游戏。
-如今它已支持绝大多数游戏和应用，但为了纪念这段历史，名字保留了下来。
-</details>
-
-<details>
-<summary><b>📌 会不会导致封号？</b></summary>
-<br>
-COPG 以不可检测为目标进行设计，但无法保证绝对安全。<b>使用风险自负。</b>
-</details>
-
-<details>
-<summary><b>⚡ 会影响性能吗？</b></summary>
-<br>
-影响极小。伪装只在应用启动时运行，不会触碰游戏内性能。
-</details>
-
-<details>
-<summary><b>🔧 如何打开 WebUI？</b></summary>
-<br>
-在 <b>KernelSU</b> 和 <b>APatch</b> 上，直接从管理器打开。在 <b>Magisk</b> 上，安装
-<b>KSU WebUI</b> 应用并从那里打开 COPG。
-</details>
-
----
-
-## 💬 社区
-
-<div align="center">
-
-[![Telegram Channel](https://img.shields.io/badge/Telegram_Channel-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/COPG_module)
-[![Telegram Group](https://img.shields.io/badge/Telegram_Group-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/TheAOSP)
-
-</div>
-
-> 🌐 **翻译由社区驱动。** 作者仅维护英文与波斯文 —— 非常欢迎为其他语言提交 PR！
-
----
-
-## ₿ 支持 COPG
-
-COPG 是我利用业余时间开发并免费提供的。如果它让你的游戏体验更上一层楼，欢迎 **随意打赏任意金额** ——
-每一份支持都是持续做出更强版本的真实动力。在 GitHub 点一颗 ⭐ 也帮助很大！
 
 | 网络 | 地址 |
-| --- | --- |
-| ![USDT ERC20](https://img.shields.io/badge/USDT-ERC20-627EEA?style=flat-square&logo=ethereum&logoColor=white) | `0xB8eb7Ea033823C9aA4616B0648B89CDbC931BAAd` |
-| ![USDT BEP20](https://img.shields.io/badge/USDT-BEP20-F0B90B?style=flat-square&logo=binance&logoColor=white) | `0xB8eb7Ea033823C9aA4616B0648B89CDbC931BAAd` |
-| ![GRAM TON](https://img.shields.io/badge/GRAM-TON-0098EA?style=flat-square&logo=ton&logoColor=white) | `UQAOHoREeGeJ0_kzJpSW3m-6Dlb_lzdHpT1a-gA7NkbuCM8N` |
+| :--- | :--- |
+| USDT，ERC20 或 BEP20 | `0xB8eb7Ea033823C9aA4616B0648B89CDbC931BAAd` |
+| GRAM, TON | `UQAOHoREeGeJ0_kzJpSW3m-6Dlb_lzdHpT1a-gA7NkbuCM8N` |
 
-> ⚠️ 转账前请 **再三核对网络** —— 发送到错误链上的资金可能会永久丢失。
+转账前请确认网络，发错网络的资金无法找回。
 
----
+</details>
 
-## 📈 活跃度
+## 作者的其他作品
 
-<div align="center">
-
-![Repobeats analytics](https://repobeats.axiom.co/api/embed/83b280d0986b3c023ed5f1fdf3f00f77288e3da3.svg "Repobeats analytics image")
-
-</div>
-
----
+- **[Ferret](https://ferret.copg.my)**：安卓内存扫描与代码注入工具。修改游戏里的数值，为应用添加功能。
+- **[NextBoard](https://github.com/AlirezaParsi/NextBoard)**：在 Gboard 里加入电脑按键、更长的剪贴板等功能。
 
 <div align="center">
+<br>
 
-**如果 COPG 提升了你的游戏体验，点一颗 ⭐ —— 真的很有帮助！**
+**COPG 让你的手机焕然一新？点个 ⭐，让更多人看到它。**
 
-由 **Alireza Parsi** 用 ❤️ 打造 · © 2026 COPG Project
+作者 **Alireza Parsi** · [copg.my](https://copg.my) · [Apache 2.0](LICENSE)
 
 </div>
